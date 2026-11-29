@@ -11930,6 +11930,7 @@ gayck.com##.simple-adv-spot
 gayemagazine.com###Containera2sdv > div > div > div[id^="comp-"]
 gayexpress.co.nz##.backstretch
 gayforfans.com##.iframe-container
+gayforfans.com##.slot-band
 gayforfans.com##a[href^="https://landing.mennetwork.com/"]
 gayfuckporn.tv,goldgay.tv,justustrannies.com##.b-random-column
 gaymaletube.name,gogaytube.tv,hdpornvideo.tv,madgaysex.com,xgaytube.tv##.b-advertisement
