@@ -11726,6 +11726,7 @@ freedownloadmanager.org##.ab1
 freedownloadmanager.org##.ab320
 freedownloadmanager.org##.download_block
 freegames.org###gla
+freeicons.io##.ad-div
 freeiptvplayer.net##.iptv_ads
 freemalaysiatoday.com##.ads-dynamic-desktop
 freemalaysiatoday.com##.ads-medium-desktop
