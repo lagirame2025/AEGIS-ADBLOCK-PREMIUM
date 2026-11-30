@@ -10789,7 +10789,7 @@ digitaltrends.com##.b-connatix
 digitaltrends.com##.dtads-location
 digitaltrends.com##.dtcc-affiliate
 digitaltrends.com,themanual.com##.dt-primis
-digitimes.com##.square-ad
+digitimes.com,manilatimes.net##.square-ad
 diglloyd.com,windinmyface.com##.placementInline
 diglloyd.com,windinmyface.com##.placementTL
 diglloyd.com,windinmyface.com##.placementTR
@@ -14125,6 +14125,8 @@ manhwaindo.com###kln-block
 manhwaindo.my##.agc-ad-slot
 manhwaindo.my##.klan
 manilatimes.net##.article-body-content > .fixed-gray-color
+manilatimes.net##.full-ad
+manilatimes.net##.styles_headerAd__8C4l4
 manitobacooperator.ca##.inline--2
 manitobacooperator.ca##.leaderboard-height
 manofmany.com##.header_banner_wrap
@@ -17652,6 +17654,7 @@ therealmediang.com##.rm-header-billboard
 therealmediang.com##.rm-inset-ad-band
 therecord.media##.article__adunit
 theregister.com##.wptl
+theretailbulletin.com###leaderbar
 theroanoketribune.org##div[id^="thero-"]
 theroar.com.au###fan-tech-anchor
 theroar.com.au##.u-d-block
