@@ -9302,7 +9302,7 @@ boingboing.net##.boing-amp-triple13-amp-1
 boingboing.net##.boing-homepage-after-first-article-in-list
 boingboing.net##.boing-leaderboard-below-menu
 boingboing.net##.boing-primis-video-in-article-content
-bokep.pemersatu.top,pemersatufun.com##.age-gate
+bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
 bokepinaja.com##.happy-footer-mobile
 bokepinaja.com##.simple-banner
@@ -9565,6 +9565,7 @@ byjus.com###adtech-top-banner-container
 c-span.org##.cspan-ad-still-prebid-wrapper
 c-span.org##.cspan-ad-still-wrapper
 cableav.video##.global-top-banner
+cableav.video##.live-ad-link
 cableav.video##.player-banner-stack
 cafonline.com##.caf-o-sponsors-nav
 caixinglobal.com##.pc-ad-left01
@@ -12299,7 +12300,7 @@ gsprating.com##.banner2
 gtaforums.com###ipsLayout_mainArea div:has(> #pwDeskLbAtf)
 gtaforums.com##div[style^="text-align: center; margin: 0px 0px 10px;"]
 gtagarage.com##.ads-playwire-container-250h
-gudangmovies21.chat,juragan.film,kawanfilm21.co##a[target*="blank"]:has(> img)
+gudangmovies21.chat,juragan.film,kawanfilm21.co,sobatmov.xyz##a[target*="blank"]:has(> img)
 gudangpemain.com##.blocker-notice
 gudangpemain.com##.blocker-overlay
 guelphmercury.com###sticky-ad-1
@@ -13034,7 +13035,7 @@ inibaru.id##.bg-grey.text-center.p-0.mb-3.mt-3
 inibaru.id##.ib_ads_square
 inibaru.id##.ib_ads_sticky
 inibaru.id##.mb-4.bg-grey.text-center
-inidramaku.net##.cm-popup-modal
+inidramaku.net,sobatmov.xyz##.cm-popup-modal
 inilah.com###ads-slot-top-header
 inilah.com###list-news-banner
 inilah.com##.bt-g1.b-g3.wb-300x100
@@ -15404,6 +15405,12 @@ pemersatufun.com###advertisement
 pemersatufun.com##.ad-native-card
 pemersatufun.com##[data-age-accept]
 pemersatufun.com##[data-age-adblock-link]
+pemersatufun.site##.ad-placement-frame
+pemersatufun.site##.ad-slot
+pemersatufun.site##.global-ads-bottom
+pemersatufun.site##.global-header-ad
+pemersatufun.site##.player-ad-gate
+pemersatufun.site##ins.eas6a97888e2
 people.com##.articleContainer__rail
 people.com##.article__broad-video
 peoplematters.in##.alertBar
@@ -16793,6 +16800,9 @@ soaphub.com##.sh-sh_inpost_4
 soaphub.com##.sh-sh_inpost_5
 soaphub.com##.sh-sh_inpost_6
 soaphub.com##.sh-sh_postlist_2_home
+sobatmov.xyz##.idmuvi-banner-aftercontent
+sobatmov.xyz##.idmuvi-floatbanner
+sobatmov.xyz##.idmuvi-topbanner-aftermenu
 soccer24.com###box-over-content-a
 soccer24.com##.zone
 soccerbase.com###ball_splash_holder
