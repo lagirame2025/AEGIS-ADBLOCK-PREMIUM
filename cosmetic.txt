@@ -16744,6 +16744,7 @@ sltrib.com##.stickyTopAd
 slurr.my.id##a[href^="https://scratchy-trick.com/"]
 smailpro.com##.ads-sidebar-right
 smailpro.com##[x-data="buysellads()"]
+smailpro.com##div[data-partner="accszone"]
 smallbusiness.co.uk##.homepage-banner-container
 smalldev.tools##a[href="https://sendit.arcana.network"]
 smallnetbuilder.com##div[id^="snb-"]
