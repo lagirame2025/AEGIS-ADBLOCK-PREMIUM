@@ -9367,6 +9367,7 @@ bonappetit.com,vanityfair.com##[data-testid="sticky-hero-ad"]
 boobieblog.com##[href^="http://join.playboyplus.com/track/"]
 booking.com##.js_sr_persuation_msg
 booking.com##.sr-motivate-messages
+booking.com##[data-results-container] > [role="listitem"]:has([data-testid="webcore-carousel"])
 booking.com##div[data-testid="property-card"]:has(a[href*="nad_id="])
 booking.com##div[data-testid="property-card"]:has(div[data-testid="new-ad-design-badge"])
 booklife.com###interstitial
@@ -10804,7 +10805,6 @@ dirproxy.com,theproxy.lol,unblock-it.com,uproxy2.biz##.nrd-general-d-box
 disasterscans.com##a[href^="https://go.onelink.me/"]
 disasterscans.com##a[href^="https://martialscanssoulland.onelink.me/"]
 disasterscans.com##a[href^="https://recall-email.onelink.me/"]
-discussingfilm.net,goonhammer.com,joemygod.com,ryxy.online,shtfplan.com,thestrongtraveller.com,topcartoons.tv,usmagazine.com,wiki-topia.com##.widget_block
 diskingdom.com##div[id="diski-"]
 disneydining.com##div[style="min-height:125px;"]
 disqus.com###siderail-sticky-ads-module
@@ -14067,7 +14067,10 @@ makeitmeme.com##div[class^="_adContainer_"]
 makemytrip.com##.adtech-desktop
 makemytrip.com##.hotDeals
 makemytrip.com##.hotelTileDt:has(.icSponsored)
+makemytrip.com##.packageDetails > div:has(> .lv3SectionWrapper > [data-testid="holAdtech"])
+makemytrip.com##[data-card-variant] a[href*="/hotel-details"]:has(img[src*="/sponsoredtag."])
 makemytrip.com##li:has(> [class="cardInteractive"] img[src*="sponsoredtag"])
+makemytrip.com##li:has(> [role="button"] > [data-testid="hotel-card-shell"] img[src*="/sponsoredtag."])
 maketecheasier.com##.header-widget
 makeuseof.com,military.com##.sidebar-first
 makeuseof.com,polygon.com,simpleflying.com##.sidebar-default
@@ -17548,6 +17551,8 @@ thehansindia.com##.right_level_7
 thehansindia.com##[class*="-ad-"]:not(#inside_post_content_ad_1_before)
 thehansindia.com##section:has(> .to-be-async-loaded-ad)
 thehansindia.com##section:has(> [class*="level_ad"])
+thehawk.in##.hawk-inline-ad-render
+thehawk.in##.hk-adwrap
 thehentai.net###balaoAdDireito
 thehentai.net##.menu_tags
 thehentai.net##.showAd
