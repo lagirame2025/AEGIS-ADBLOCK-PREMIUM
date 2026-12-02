@@ -10712,7 +10712,7 @@ detik.com##.skinad_1
 detik.com##.skinad_2
 detik.com##.skybanner
 detik.com##.staticdetail_ads
-detik.com##.staticdetail_container:has(.staticdetail_ads)
+detik.com##.staticdetail_container
 detik.com##.teads-player
 detik.com##.top_banner_bar
 detik.com##body > div[id^="div-gpt-ad-"]
