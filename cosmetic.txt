@@ -10659,6 +10659,7 @@ depressionforums.org###tdi_72
 depressionforums.org##.tdi_66
 dermatologytimes.com##.pb-24
 dermnetnz.org##.advertisement__wrap
+dermnetnz.org##.trendMD
 dermstore.com,lookfantastic.com##.integration-sponsored-ads-pdp-container
 dermstore.com,lookfantastic.com##.sponsored-product-plp
 deseret.com##.Ad-space
@@ -11234,6 +11235,7 @@ evoke.ie###ev_desktop_mpu1
 evoke.ie##.evoke_billboard_single
 evoke.ie,extra.ie##.jw-player-video-widget
 evreporter.com##.widget_media_image:not(:has(a[href^="https://evreporter.com/"]))
+evsandbeyond.co.nz##.evsb-sponsors
 evtech.news##.article-ad-widget
 evtech.news##.article-top-hero-ad
 evtech.news##.home-intel-ad-stack
