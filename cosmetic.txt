@@ -18450,6 +18450,7 @@ vox.com##[data-concert="outbrain_post_tablet_and_desktop"]
 voxelmatters.com##.rss-ads-orizontal
 vpforums.org###master1
 vpforums.org##td[align="center"][style="padding: 0px;"]
+vpnjantit.com###evo-corner
 vpnmentor.com##.side-top-vendors-wrap
 vpntierlists.com##.bottom-6
 vpornvideos.com###mn-container
