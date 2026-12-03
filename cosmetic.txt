@@ -8524,6 +8524,7 @@ anixverseone.com###floatads1
 annodz.com##.p-banner-wrapper.first
 annodz.com##.p-sidebar-wrapper
 anoboy.gg##html > div[style="position: fixed; inset: 0px; z-index: 2147483647; pointer-events: auto;"]
+ansembed.net##[id^="uix_"]
 antaranews.com##div[style="min-width:300px;min-height:250px;"]
 antaranews.com##div[style="min-width:336px;min-height:280px;"]
 antiguanewsroom.com##div[id^="antig-"]
@@ -15217,6 +15218,7 @@ openalternative.co##div:has(> div > a[href^="/advertise"]):has(> a[target="_blan
 openalternative.co##div:has(> div > h2 > a[href="/advertise"])
 openalternative.co##div[class="relative flex max-md:order-3"]:has(a[href="/advertise"])
 openalternative.co##div[class="relative flex"]:has(a[href="/advertise"])
+openapk.net##.oa-ad
 openguessr.com##.bottomFooterAds
 openkerja.id##.dlpro-topbanner-aftermenu
 openloading.com###fakeplayer
