@@ -15094,6 +15094,7 @@ nymag.com##.products-package_single
 nypost.com##.single__outbrain
 nypost.com##.widget_nypost_dfp_ad_widget
 nypost.com,pagesix.com##.billboard-overlay
+nypost.com,pagesix.com##[data-ad-target]
 nytimes.com###bottom-wrapper
 nytimes.com###top-wrapper
 nytimes.com##.css-142l3g4
