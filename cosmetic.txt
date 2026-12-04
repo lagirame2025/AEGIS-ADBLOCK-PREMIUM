@@ -10864,8 +10864,8 @@ doordash.com##.hDHYLH.sc-bd87b8a6-0
 doordash.com##div:has(> a[data-anchor-id="SponsoredStoreCard"])
 dormtherapy.com##.DesktopStickyBanner
 doroni.me##.Content__banner-image
-doroni.me##ins.adsbygoogle
 doroni.me,doronime.id##.show.Popup
+doroni.me,emitennews.com##ins.adsbygoogle
 doseofporn.com,jennylist.xyz##[href="/goto/desire"]
 dosgamesarchive.com##.banner_container
 dot.la##.job-wrapper
@@ -11084,7 +11084,23 @@ embed.listcorp.com##a[href^="https://j.moomoo.com/"]
 embedsun.cc##[id^="bg_wrap_"]
 emblemsbf.com##[style="margin:10px;background: #f7f7f7;border-radius: 4px;"]
 emergencyemail.org,out.com##.footer
+emitennews.com###adsSpaceSlider
 emitennews.com###myPopup
+emitennews.com##.ads-bottom-sticky-desktop
+emitennews.com##.ads-bottom-sticky-mobile
+emitennews.com##.ads-landscape-1
+emitennews.com##.ads-right-bottom-trending
+emitennews.com##.ads-square-1
+emitennews.com##.area-ads-sticky-mobile
+emitennews.com##.aside-ads
+emitennews.com##.content-ads-left
+emitennews.com##.content-ads-right
+emitennews.com##.floating-image
+emitennews.com##.home-ads
+emitennews.com##.navbar-ads
+emitennews.com##.navbar-ads-mobile
+emitennews.com##.overlay-full
+emitennews.com##.popup-ads
 emitennews.com##[class^="ads-space-"]
 emojipedia.org##div[class="flex flex-col items-center md:order-1"]
 emojiphrasebook.com##.adBottom
@@ -17104,6 +17120,8 @@ suara.com##div#adds-top
 suara.com##div.placeholder_pariwara
 suara.com,tribunnews.com###anchorads
 suffolknewsherald.com###story_one_by_one_group
+sukasex.net,sukasex.tv###cgb7-popup
+sukasex.net,sukasex.tv###muvi-tg-popup
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 suki48.web.id##.iklanSUKI
 sumanasa.com##.adcontent
