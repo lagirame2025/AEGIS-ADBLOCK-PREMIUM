@@ -8488,7 +8488,6 @@ anikuro.to##div[style="position: absolute; z-index: 99999"]
 animalcrossingworld.com##.at-sidebar-1
 animalfactguide.com,msn.com,portlandmonthlymag.com,romsgames.net,sportsmediawatch.com##.adlabel
 animasu.cc##.lmd-iklan
-animasu.cc,animexin.xyz,ganool.nl,ganool.ph,kiryuu.org,lmanime.com,luciferdonghua.in,mangaindo.me,mangakita.id,realmscans.com###teaser3
 anime-planet.com##.halo
 anime-sharing.com,forums.bluemoon-mcfc.co.uk##.samUnitWrapper
 animecorner.me##.ezoic_sidebar_advertisement_1
@@ -9332,6 +9331,7 @@ bolasport.com,juara.net##.cls-geniee
 bolasport.com,kompas.tv##.mgidclsbanner
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com##.wrap-ads-leaderboard
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##.placeholder_medium
+bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,matamata.com,mobimoto.com,suara.com##div[style*="min-height: 100px"]:has(> div[id^="div-ad-"])
 bolatimes.com,dewiku.com,guideku.com,himedik.com,hitekno.com,mobimoto.com##.placeholder_leaderboard
 bolatimes.com,dewiku.com,guideku.com,himedik.com,matamata.com,mobimoto.com##.wrap-ads-r
 bolatimes.com,dewiku.com,guideku.com,himedik.com,matamata.com,mobimoto.com,suara.com###div-ad-skin_right
@@ -9993,12 +9993,17 @@ cnn.com##[data-zone-label="Paid Partner Content"]
 cnnindonesia.com##.bottom_banner_container
 cnnindonesia.com##.detail_ads
 cnnindonesia.com##.mr3:has([id^="div-gpt-ad"])
+cnnindonesia.com##.text-center:has(> #div-gpt-ad-1568093263740-0)
+cnnindonesia.com##div[style*="position: fixed"][style*="top: 0"]:has([id^="div-gpt-ad-"])
+cnnindonesia.com,detik.com###megabillboard-desktop
+cnnindonesia.com,detik.com##.billboard-top
 cnnindonesia.com,detik.com##.bottom_banner_bar
 cnnindonesia.com,detik.com,haibunda.com##.ads-scrollpage-container
 cnnindonesia.com,detik.com,haibunda.com##.ads-scrollpage-height
 cnnindonesia.com,detik.com,haibunda.com##.parallaxindetail
 cnnindonesia.com,detik.com,haibunda.com,insertlive.com##.paradetail
 cnnindonesia.com,detik.com,insertlive.com,teknoup.com##.footer_banner
+cnnindonesia.com,haibunda.com##.parallax1
 cnx-software.com###fixeddbar
 cnx-software.com###text-10
 cnx-software.com##.gsonoff
@@ -10334,6 +10339,7 @@ crypto.news##.a49292cf69626
 crypto.news##.b6470de94dc
 crypto.news##.rexas-presale
 crypto.news##.sponsored-button-group
+cryptobriefing.com##.cbr-adband
 cryptobriefing.com##.na-item.item
 cryptocompare.com##.front-page-info-wrapper
 cryptocompare.com##.item-special
@@ -10693,7 +10699,6 @@ detectiveconanworld.com##a[href^="https://brave.com/"]
 detik.com###adv-callback
 detik.com###adv-caption-lead
 detik.com###inventory-p5
-detik.com###megabillboard-desktop
 detik.com###otp_banner
 detik.com###sto_banner
 detik.com###top_banner
@@ -10703,7 +10708,6 @@ detik.com##.balloon_close
 detik.com##.balloon_closekiri
 detik.com##.banner_inside_article
 detik.com##.bb_banner
-detik.com##.billboard-top
 detik.com##.breakingnews-float
 detik.com##.close_tb
 detik.com##.close_tbot
@@ -12382,7 +12386,6 @@ haibunda.com##.ads_native_d
 haibunda.com##.billboard__banner
 haibunda.com##.m-r1:has([id^="div-gpt-ad"])
 haibunda.com##.m-r2:has([id^="div-gpt-ad"])
-haibunda.com##.parallax1
 haitiantimes.com,renonr.com,wyofile.com##.below-header-widgets
 halodoc.com##.relative.block
 halodoc.com##hd-base-display-ads
@@ -13582,6 +13585,13 @@ komikpoi.com##.wp-iklan-header
 komikpoi.com##.wp-iklan-slider-left
 komikpoi.com##.wp-iklan-slider-right
 komikstation.com###floatbanner
+komikstation.com##.code-block:has(a[href^="https://cutt.ly/"])
+komikstation.com##a[href="https://cutt.ly/komikstation"]
+komikstation.com##a[href^="https://campaign.akseskdslot.net/"]
+komikstation.com##a[href^="https://cutt.ly/KyUBwroK"]
+komikstation.com##a[href^="https://pakdeslotmaxwin.com/"]
+komikstation.com##div:has(> a > img[src^="https://klikcdn.com/"])
+komikstation.com##img[src^="https://klikcdn.com/"]
 komiku.com##.widget_text:has([href^="https://shope.ee/"])
 komonews.com##.index-module_featuredVideosWhiteWrapper__kfND
 kompas.com###box-zone_osm
@@ -14090,6 +14100,8 @@ makemytrip.com##li:has(> [role="button"] > [data-testid="hotel-card-shell"] img[
 maketecheasier.com##.header-widget
 makeuseof.com,military.com##.sidebar-first
 makeuseof.com,polygon.com,simpleflying.com##.sidebar-default
+malangterkini.id##.banner.section
+malangterkini.id##table[style="background-color:#e5e5e5"]
 malaysiakini.com###gpt-layout-top-container
 malaysiakini.com##.hero_adslot
 malaysiakini.com##.my-5
@@ -14370,7 +14382,15 @@ mirror.co.uk,themirror.com##.ad-placeholder
 mirror.co.uk,themirror.com##.shopwindow-advertorial
 mirrored.to##.centered > form[target^="_blank"]
 mirrored.to##tbody > tr:has(> td[data-label="Host"] > img[src="https://www.mirrored.to/templates/mirrored/images/hosts/FilesDL.png"])
-mirrorkomik.net###adrandpop
+mirrorkomik.info##a[href="/buatjajan"]
+mirrorkomik.info##div:has(> iframe[data-aa])
+mirrorkomik.info##iframe[data-aa]
+mirrorkomik.info##img[alt^="Ads Banner"]
+mirrorkomik.info,mirrorkomik.net###adrandpop
+mirrorkomik.info,mirrorkomik.net##.lihatsini
+mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="inset: 0"][style*="z-index: 999998"]
+mirrorkomik.info,mirrorkomik.net##div[style*="position: fixed"][style*="top: 50%"][style*="left: 50%"][style*="transform: translate(-50%, -50%)"]
+mirrorkomik.info,narasininja.net##.blox.kln
 mirrorkomik.net###aplikasi
 miruro.bz,miruro.ru,miruro.to,miruro.tv##.monkey
 mishaptube.com##.table
@@ -14713,6 +14733,15 @@ nanoreview.net###the-app > .mb
 nanoreview.net##.gtx_lol_o_desktop
 nanoreview.net##.rtx_3_desktop
 narasi.tv##.pb-6.billboard
+narasininja.net###floatBottom
+narasininja.net###floatOverlay
+narasininja.net##.blox.mlb
+narasininja.net##.float-box
+narasininja.net##.float-overlay
+narasininja.net##a[href="https://cutt.ly/yukbola-member-2"]
+narasininja.net##div:has(> a[href^="https://www.google.com/search?q=katsu5"])
+narasininja.net##img[src^="https://narasininja.net/ads-img/"]
+narasininja.net##img[src^="https://narasininja.net/ads/"]
 narkive.com##a[href^="https://rfnm.io/?"]
 narrow.one##.game-ad-wrapper
 nasdaq.com##[class^="ads_"]
@@ -18800,6 +18829,7 @@ wolfsgamingblog.com##.wpa-about
 wolipop.detik.com##div[data-ads]
 wolipop.detik.com##div[style*="min-height:150px"][style*="width:100%"]
 wolipop.detik.com##div[style*="width:300px"][style*="min-height:250px"]
+wolt.com##.wolt-sponsored
 wolt.com##div[data-test-id="MainDiscoveryContent"] li:has(> div.cb-elevated:has(button[data-test-id="AdvertisingLabel"]))
 wolt.com##div[data-test-id="SearchResultVenueSection"] li:has(> div.cb-elevated button[data-test-id="AdvertisingLabel"])
 wolt.com##ul[data-test-id="VenueVerticalListGrid"] > li:has( > div.cb-elevated button[data-test-id="AdvertisingLabel"])
