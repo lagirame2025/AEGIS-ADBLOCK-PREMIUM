@@ -4998,7 +4998,6 @@
 .ad-banner-2
 .ad-banner-250x600
 .ad-banner-300
-.ad-banner-300x250
 .ad-banner-5
 .ad-banner-6
 .ad-banner-728x90
@@ -7998,6 +7997,7 @@
 .adslot-area
 .adslot-banner
 .adslot-billboard
+.adslot-feature
 01nonton.com,bioskop45.com,drakorindo.tv,idbioskop.com,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
 01ntn.cc##[href^="https://goratu.site"]
 01ntn.top###banlogo
