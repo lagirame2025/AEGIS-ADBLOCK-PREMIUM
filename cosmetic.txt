@@ -17088,6 +17088,7 @@ str8ongay.com##.aside-itempage-col
 straitstimes.com###am-widget
 straitstimes.com###below-article-thumbnails-0
 straitstimes.com##.article-ads-wrapper
+stratechery.com##.wp-image-20421
 strategicenergy.eu##.et_pb_text_inner > [href] > [src]
 streambola.group###floating_banner_top
 streambola.group###popupklan
