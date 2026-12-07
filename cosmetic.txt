@@ -9567,7 +9567,10 @@ c-span.org##.cspan-ad-still-prebid-wrapper
 c-span.org##.cspan-ad-still-wrapper
 cableav.video##.global-top-banner
 cableav.video##.live-ad-link
+cableav.video##.play-banner
 cableav.video##.player-banner-stack
+cableav.video##a[href^="/go/ad/"]
+cableav.video##img[src*="/uploads/ads/"]
 cafonline.com##.caf-o-sponsors-nav
 caixinglobal.com##.pc-ad-left01
 calcalistech.com##.Ctech_general_banner
@@ -11408,6 +11411,7 @@ fastseduction.com,fieggen.com,geekwire.com,landreport.com,semiengineering.com,vu
 fastseduction.com,independent.co.uk###partners
 fastweb.com##.a_cls_s
 favouriteus.uk###adop_bfd
+fcjav.com,javplayer.org,pubjav.com##.mvic-ads
 fctables.com##.box-width > .hidden-xs
 fctables.com##div[style^="background:#e3e3e3;position:fixed"]
 fdiintelligence.com##.mid-desktop
@@ -12017,6 +12021,9 @@ gelbooru.com##[style$="height: 250px; "]
 gelbooru.com,xozilla.com##[style^="height: 250px !important;"]
 gemoo.com##.adlet_mobile
 gemoo.com##.sprtadv
+gendis.id##.td-a-ad:empty
+gendis.id##.td-a-ad:has(> [data-type="_mgwidget"])
+gendis.id##div[data-type="_mgwidget"]
 genius.com##.SectionLeaderboard__Center-sc-4496dd88-1
 genius.com##[class^="InreadContainer__"]
 genius.com##div[data-testid="sticky-leaderboard"]
@@ -13255,7 +13262,7 @@ jav4tv.com##aside:has(.ads_300_250)
 javacodegeeks.com##div[id^="adngin-"]
 javbabe.net###popup
 javcab.com##.advt-spot
-javct.net##.player-ads-col
+javct.net,javplayer.org##.player-ads-col
 javedit.com##.sidebar_widget
 javfor.tv###smac12403o0
 javfor.tv##.banner-c
@@ -13276,6 +13283,7 @@ javlibrary.com##.bottombanner2
 javneon.tv##.pt-45 > .pb-3.pb-e-lg-40.text-center
 javplayer.com###jsVideoOverlay
 javplayer.com##.ad-box
+javplayer.org##.player-banner
 javsubid.sx##.sidebar-ads
 javtiful.com###showerm
 javtiful.com##.col.pb-3:has(.badge.bg-danger)
@@ -16011,6 +16019,7 @@ psypost.org##.jeg_midbar
 ptonline.com##.adBlock--center-column
 ptonline.com##.adBlock--right-column
 ptonline.com##.large-horizontal-banner
+pubjav.com##.ads-player-300
 publicbooks.org##.pb_ads_widget
 publicflashing.me##div.hentry
 publichealthpolicyjournal.com##.custom-slider
