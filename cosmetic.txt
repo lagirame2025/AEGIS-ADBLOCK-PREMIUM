@@ -9009,7 +9009,6 @@ beritasatu.com##.d-flex.w-100:has([id^="div-gpt-ad"])
 beritasatu.com##.gam-ads
 beritasatu.com##div.pt-0.mt-0.mb-3
 beritasatu.com##div[style="font-family: helvetica, arial;font-size: 10px;padding: 5px 0px;background-color:#f4f4f4;color:#333;text-align: center;"]
-beritasatu.com##header > div:nth-of-type(1)
 beritasatu.com,cnnindonesia.com,detik.com###billboard
 beritasatu.com,investor.id##.underlay-ad-text-box
 beritasatu.com,jakartaglobe.id##.underlay-ad
@@ -9315,7 +9314,7 @@ bolanas.com,bolasport.com,grid.id,gridoto.com,juara.net,motorplus-online.com##.a
 bolanas.com,bolasport.com,grid.id,gridoto.com,juara.net,motorplus-online.com##.ads__top-big
 bolanas.com,bolasport.com,gridoto.com,juara.net##.ads_below_photo
 bolanas.com,bolasport.com,gridoto.com,juara.net,motorplus-online.com,parapuan.co##.cls-outstream
-bolanas.com,grid.id,juara.net,kontan.co.id##.ads-partner-wrap
+bolanas.com,grid.id,gridoto.com,juara.net,kontan.co.id##.ads-partner-wrap
 bolanas.com,juara.net##.ads-paralax
 bolasport.com##div.content_footer--list:nth-of-type(2)
 bolasport.com,grid.id,gridoto.com,juara.net,kompasiana.com##div.ads-inf-box
@@ -10725,7 +10724,7 @@ detik.com##.staticdetail_container
 detik.com##.teads-player
 detik.com##.top_banner_bar
 detik.com##body > div[id^="div-gpt-ad-"]
-detik.com##div:nth-of-type(7)
+detik.com##div[data-ads]
 detik.com##div[style^="margin: 10px auto;width: 970px;height: 250px"]
 detik.com,haibunda.com##.mr:has(.mr1-scrollpage-container .mr1-scrollpage-banner)
 detik.com,haibunda.com##.mr:has(.mr2-scrollpage-container .mr2-scrollpage-banner)
@@ -12138,7 +12137,7 @@ glowing.com##.adsWrapper-0-0-136
 gmanetwork.com###mrec-container
 gmanetwork.com##.ivs-placeholder
 gmanetwork.com##.mrect
-goaceh.id##.textwidget.custom-html-widget
+goaceh.id,ulasan.co##.textwidget.custom-html-widget
 goal.com##.ad-slot-live-score
 goal.com##.aside_ad-rail__cawG6
 goal.com##.commercial
@@ -12293,6 +12292,7 @@ gridinsoft.com###modal-leave
 gridinsoft.com##.am-report-anchor
 gridinsoft.com##[data-report-ad]
 gridoto.com###div-Inside-Medium-Rectangle
+gridoto.com###stickyFooterAdContainer
 gridoto.com##.ads-liftdown
 gridoto.com##.ads__stick__fluid--left
 gridoto.com##.ads__stick__fluid--right
@@ -15365,7 +15365,6 @@ parapuan.co##.commSkin__fluid--right.commSkin__fluid
 parapuan.co##.div-gpt-ad-top-wrapper
 parapuan.co##.mb3.gpt-ad-head-wrapper.widget
 parapuan.co,sonora.id###div-Inside-MediumRectangle2
-parcelsapp.com##body > div:nth-of-type(2)
 parkers.co.uk##.inline-leaderboard-ad-wrapper
 partnerkin.com###ap_bck
 partnerkin.com##.ab_ghost
@@ -17223,12 +17222,14 @@ tabloidsenayan.com##.ts-ad-slot
 tabloidsenayan.com##.ts-managed-ad
 tabloidsenayan.com##.ts-netad
 tafsirweb.com###iklanACT
+tafsirweb.com###popup-promo-banner
+tafsirweb.com###popup-promo-box
 tafsirweb.com###promo-after
 tafsirweb.com###promo-banner
 tafsirweb.com###promo-box
+tafsirweb.com###promo-overlay
 tafsirweb.com##.hot_deals_green
 tafsirweb.com##.is-resized.size-large.aligncenter
-tafsirweb.com##article:nth-of-type(2) > div:nth-of-type(3)
 taiyangnews.info##.widget-module__widgetWrapper__Rzg0s
 takeuforward.org##.sales-timer-banner
 takeuforward.org##[alt="Ad Panel"]
@@ -18162,6 +18163,7 @@ tvonenews.com,viva.co.id##.slotiklan-custom-desktop
 tvrinews.com##.ad-wing-left.ad-wing
 tvrinews.com##.ad-wing-right.ad-wing
 tvrinews.com##.lg_ads
+tvrinews.com##img[alt="Iklan"]
 tvtropes.org###asteri-sidebar
 tvtropes.org###mobile_1
 tvtropes.org###mobile_2
@@ -18836,7 +18838,6 @@ wltreport.com##.code-block-label
 wmtips.com##.a3f17
 wncv.com##.simple-image
 wolfsgamingblog.com##.wpa-about
-wolipop.detik.com##div[data-ads]
 wolipop.detik.com##div[style*="min-height:150px"][style*="width:100%"]
 wolipop.detik.com##div[style*="width:300px"][style*="min-height:250px"]
 wolt.com##.wolt-sponsored
