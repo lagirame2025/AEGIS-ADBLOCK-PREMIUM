@@ -10870,7 +10870,11 @@ doordash.com##.hDHYLH.sc-bd87b8a6-0
 doordash.com##div:has(> a[data-anchor-id="SponsoredStoreCard"])
 dormtherapy.com##.DesktopStickyBanner
 doroni.me##.Content__banner-image
+doroni.me,doronime.id##.Content__banner
+doroni.me,doronime.id##.Fixed
 doroni.me,doronime.id##.show.Popup
+doroni.me,doronime.id##a[target*="blank"] > picture
+doroni.me,doronime.id,gudangmovies21.chat,juragan.film,kawanfilm21.co,sobatmov.xyz##a[target*="blank"]:has(> img)
 doroni.me,emitennews.com##ins.adsbygoogle
 doseofporn.com,jennylist.xyz##[href="/goto/desire"]
 dosgamesarchive.com##.banner_container
@@ -12326,7 +12330,6 @@ gsprating.com##.banner2
 gtaforums.com###ipsLayout_mainArea div:has(> #pwDeskLbAtf)
 gtaforums.com##div[style^="text-align: center; margin: 0px 0px 10px;"]
 gtagarage.com##.ads-playwire-container-250h
-gudangmovies21.chat,juragan.film,kawanfilm21.co,sobatmov.xyz##a[target*="blank"]:has(> img)
 gudangpemain.com##.blocker-notice
 gudangpemain.com##.blocker-overlay
 guelphmercury.com###sticky-ad-1
@@ -12978,7 +12981,11 @@ indonesians.id,jmnews.id,pojoksatu.id##.ads__top
 indonesians.id,pojoksatu.id##.ads__sticky__bottom__wrapper
 indonesiasatu.kompas.com##.bannerTop1
 indoporn.pro##.full-brkas-container
+indoporntube.com##[id^="container-"].justify-center:has(> script)
+indoporntube.com##a[href="/page/contact?type=place-ads"]
+indoporntube.com##a[href^="https://funtret.id"]
 indoporntube.com##div[class*="backdrop-blur-sm"]
+indoporntube.com##div[class*="min-h-[80px]"]:has(> a[href^="https://funtret.id"])
 indoporntube.com##svg.lucide-shield-alert
 indosiar.com###headerbanner
 indosport.com###billboardad
@@ -13329,13 +13336,20 @@ johncodeos.com##.johnc-widget
 joindota.com##.monkey-container
 joins.com,kmplayer.com##.r_banner
 jokersupdates.com##.container_contentrightspan
+journalarta.com##.ja-ad-after-content
+journalarta.com##.ja-ad-article-sky
 journalarta.com##.ja-ad-below-article
 journalarta.com##.ja-ad-hanging-right
+journalarta.com##.ja-ad-header-banner
+journalarta.com##.ja-ad-in-content
+journalarta.com##.ja-ad-infeed
 journalarta.com##.ja-ad-leaderboard
 journalarta.com##.ja-ad-matched
+journalarta.com##.ja-ad-sidebar-3
 journalarta.com##.ja-ad-sidebar-left
 journalarta.com##.ja-ad-sidebar-single
 journalarta.com##.ja-ad-slot
+journalarta.com##.ja-ad-sticky-hbar
 journalarta.com##.ja-sidebar-hanging-lane
 journalarta.com##.ja-wpush-show
 journeybytes.com,thebeaverton.com,thisisanfield.com,unfinishedman.com,vice.com,windowsreport.com##.ai-viewport-1
@@ -13732,6 +13746,10 @@ kumparan.com##[data-qa-id^="right-skyscrapper-ads"]
 kupondo.com##.entry-content > .row
 kurocore.com##.ad-b1
 kuronime.sbs###aiklantengah
+kuronime.sbs##aside[aria-label="Sponsor"]
+kuronime.sbs##div[id^="teaser"]
+kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
+kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
 kuyhaa.id###gp-download-wrapper
 kuyhaa.id##.ad-link-buttons
 kuyhaa.me##div[data-nosnippet] a[target="_blank"] input[type="image"]
@@ -15596,7 +15614,7 @@ ping0.cc##.aditems
 pinkvilla.com###skinnerAdClosebtn
 pinkvilla.com##.skinnerAd
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
-pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style="color: var(--sema-color-text-subtle);"])
+pinterest.com##[role="listitem"]:has(.box_k[class^="box_k margin"] + [class^="box_k margin"] span[style^="color:"])
 pinterest.com##a[href*="&epik="]
 pinterpoin.com###banner-ad-1
 piraproxy.app###vpnBarUR99472
@@ -16200,7 +16218,6 @@ realthaisluts.com##.video-list-ads
 realtytoday.com##.page-bottom
 realtytoday.com##.page-middle
 rebelnews.com##.shopify-buy-frame
-reborn.layarwibu.com##a[rel~="sponsored"]
 receive-sms.cc##.content-adsense
 recipes.timesofindia.com##.flipkartbanner
 recordbate.com##.image-box
