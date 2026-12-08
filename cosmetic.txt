@@ -13277,6 +13277,7 @@ javgg.net###adlink
 javgg.net##[href^="https://onlyfans.com/action/trial/"]
 javgg.net##iframe.lazyloaded.na
 javhd.today###ics
+javhd.today##.adv-footer
 javhub.net##[href^="https://r.trwl1.com/"]
 javhub.net##[href^="https://t.javhd-trk.com/"]
 javlibrary.com##.bottombanner2
