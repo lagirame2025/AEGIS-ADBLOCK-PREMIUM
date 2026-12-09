@@ -11245,6 +11245,7 @@ euroweeklynews.com##[data-revive-zoneid]
 euroxxx.net###block-15
 ev-database.org##.adslot_detail1
 ev-database.org##.adslot_detail2
+eventbrite.com##div[class*="__feedCardCell"]:has([class*="EventCardPromoted"])
 evertiq.com,mediamanager.co.za##.bnr
 everydaykoala.com,playjunkie.com##[class*="__adspot-title-container"]
 everydaykoala.com,playjunkie.com##[class*="__adv-block"]
@@ -15633,7 +15634,9 @@ pixabay.com##.present-g-item
 pixabay.com##[class*="cell--"]:has([role="link"]:not(a))
 pixabay.com##[class^="adsSection"]
 pixabay.com##[class^="gettySponsored"]
+pixabay.com##div:has(> div > button > div > div > img[src^="https://media.istockphoto.com/"])
 pixabay.com##div:has(> div > button):has(> div > div > [role="link"] > img)
+pixabay.com##div:has(> div > div > button > img[src^="https://media.istockphoto.com/"])
 pixabay.com##div[class*="SectionGroup"] > div:has(a[href*="sponsored_"])
 pixabay.com##div[class]:has(> [class^="title--"] a[href*="sponsored"])
 pixabay.com##div[class]:has(> div > div > a[aria-label="Sponsored Images"])
