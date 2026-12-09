@@ -8662,7 +8662,10 @@ artsy.net##.dDusYa
 artsy.net##.ePrLqP
 arydigital.tv###zzright
 arydigital.tv,barakbulletin.com##.bsac
+arynews.tv##.leaderboard-ad-container
+arynews.tv##.sidebar-ad
 arynews.tv##.tdi_103
+arynews.tv,ians.in##.add-inner
 as.com##.slider-producto
 as.com,desdelinux.net,tutiempo.net,ubunlog.com##.publi
 as.com,gokunming.com##.prom
@@ -12778,7 +12781,6 @@ iai.tv##.article-sidebar-adimage
 iai.tv##.auw--container
 iai.tv##.iai-article--footer-image
 iamgujarat.com,indiatimes.com,samayam.com,vijaykarnataka.com##.colombia
-ians.in##.add-inner
 iberita.com##[style="float:right; margin:7px 0 10px 10px;"] > small
 ibtimes.co.uk##.middle-leaderboard
 ibtimes.co.uk,ibtimes.com,musictimes.com##.page-top-mobile-video
@@ -17330,6 +17332,7 @@ technical.city###button_buy_single_item_before_compare_button_click
 technical.city##.not-mobile-only
 technical.city##div[class^="banner_"]
 technicalarp.com##.Arpian-ads
+technobezz.com##.product-recommendations-widget
 technology.org##.techorg-banner
 technologynetworks.com##.adverts_footer_scrolling_advert
 technologynetworks.com##.inner_content_olp_on_site_landing_page
