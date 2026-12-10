@@ -10655,6 +10655,7 @@ defiantamerica.com##.defia-widget
 definebabe.com##.right-sidebar
 definebabe.com##.subheader
 defkey.com##.stickyTop
+delfi.lt##.banner--square
 delicious.com.au,taste.com.au##.prom-header
 delik.tv##.parallax-clip
 delik.tv,realitakita.com##.gpt-ad-inner
@@ -12955,6 +12956,8 @@ indianmasterminds.com##.elementor-widget-html > .elementor-widget-container > di
 indianmasterminds.com##.elementor-widget-image > .elementor-widget-container:has(a:not([href^="https://indianmasterminds.com/"])[target="_blank"])
 indianmasterminds.com##.ftrstkyad
 indianpornvideos.com##.vdo-unit
+indianweekender.co.nz##.ads_section
+indianweekender.co.nz##.iw-ad-image
 indiatimes.com###adslot_wrapper
 indiatimes.com###custom_ad_wrapper_0
 indiatimes.com##.amazonProductSidebar
