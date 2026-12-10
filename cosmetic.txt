@@ -10235,6 +10235,9 @@ core77.com##.promo_zone
 cornish-times.co.uk###teads
 cornish-times.co.uk,farnhamherald.com,iomtoday.co.im##.ggzoWi
 corrosionhour.com##.corro-widget
+cosmeticsbusiness.com##.a1vert
+cosmeticsbusiness.com##.a1vert-inner
+cosmeticsbusiness.com##.modal-overlay
 cosmic345.co##.mlb
 cosmogirl.co.id##.bnr
 cosmopolitan.in##.adMainWrp
