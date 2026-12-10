@@ -13776,6 +13776,9 @@ laineygossip.com###date-banner
 laist.com##.AdModule-container
 laist.com##.Page-above
 lakeconews.com##.mod_ijoomlazone
+lamag.com###genesis-sidebar-primary
+lamag.com##.has-lg-margin-bottom:has(.mai-ad-unit)
+lamag.com##.mai-ad-video
 lambgoat.com###pwDeskLbAtf-container
 lankanewsweb.net##.tdm_block_inline_image
 lapa.ninja##.col-sm-1
