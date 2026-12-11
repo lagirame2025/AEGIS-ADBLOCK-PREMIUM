@@ -4983,7 +4983,6 @@
 .ad-aps-wide
 .ad-area--pd
 .ad-area-small
-.ad-area:not(.text-ad)
 .ad-article-breaker
 .ad-article-inline
 .ad-article-teaser
@@ -5086,7 +5085,6 @@
 .ad-box1
 .ad-box2
 .ad-box3
-.ad-box:not(#ad-banner):not(:empty)
 .ad-box_h
 .ad-boxamp-wrapper
 .ad-boxbottom
@@ -7998,6 +7996,8 @@
 .adslot-banner
 .adslot-billboard
 .adslot-feature
+.adslot-inline-wide
+.adslot-mpu
 01nonton.com,bioskop45.com,drakorindo.tv,idbioskop.com,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
 01ntn.cc##[href^="https://goratu.site"]
 01ntn.top###banlogo
@@ -13082,6 +13082,7 @@ inilah.com###list-news-banner
 inilah.com##.bt-g1.b-g3.wb-300x100
 inilah.com##.bt-g1.b-g3.wb-300x250
 inilah.com##.mui-style-1q8992d.MuiList-padding.MuiList-root > div.mui-style-0.MuiBox-root
+inilah.com##.mui-style-nl32si.MuiStack-root
 inilah.com##.mui-style-za8aav
 inilah.com##div.mui-style-b34tjk
 inilah.com##div[style="height:278px;width:100%;background-color:#efefef;display:flex;align-items:center;justify-content:center;gap:1px"]
@@ -18970,6 +18971,7 @@ wvnews.com##.automatic-ad
 wwe.com##.l-hybrid-col-frame_rail-wrap
 wweek.com##.pb-f-phanzu-phanzu-ad-code
 wwfoldschool.com##.wwfol-entity-placement
+www.detik.com##div[style*="width: 970px"][style*="height: 250px"]
 www.yahoo.com##.ad-container
 www.yahoo.com##[id^="mid-center-ad"]
 www.yahoo.com##[style="top: calc(-90px + 100vh);"]
