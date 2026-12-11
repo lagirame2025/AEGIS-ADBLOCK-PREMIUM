@@ -15091,6 +15091,7 @@ noon.com##div[id*="-adProductsListBanner-"]
 noon.com##div[id^="v-sensor-component-"]:has(> div[class*="_dynamicBannerWrapper_"] > div[class*="_dynamicBannerContainer_"] > div[class*="_labelContainer_"])
 noon.com##div[id^="v-sensor-component-"]:has(> div[class*="_labelContainer_"])
 nordot.app##.main__ad
+nordstrom.com###product-recommendations-shelf-pdp-carousel
 nordstrom.com###sponsored-carousel-sponsored-carousel
 nordstrom.com##.revjet_container
 nordstrom.com##iframe[data-revjet-options]
