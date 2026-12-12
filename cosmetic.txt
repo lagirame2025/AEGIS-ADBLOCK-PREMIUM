@@ -8419,7 +8419,7 @@ amateurfapper.com,iceporn.tv,pornmonde.com##.sources
 amateurphotographer.com###VideoAdContainer
 amateurphotographer.com##.pageskin-ads
 amateurphotographer.com,cryptoslate.com,techspot.com##.cta
-amateurphotographer.com,sherwood.news##.content-ad
+amateurphotographer.com,liquipedia.net,sherwood.news##.content-ad
 amateurphotographer.com,stuff.tv##.c-squirrel-embed
 amateurporn.me,eachporn.com##.item[style]
 amazingfoodmadeeasy.com##a[href^="http://www.amazon.com/gp/product"]
