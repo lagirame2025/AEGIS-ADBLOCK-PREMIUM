@@ -13951,6 +13951,7 @@ linuxtopia.org##[src^="/includes/index.php/?img="]
 liputan6.com###bottomframe-toggle
 liputan6.com##.banner--bottomframe
 liputan6.com##.box-ads-right
+liquipedia.net##.fo-nttax-infobox-adbox
 listdle.com##.sponsored-card-bg
 listennotes.com###ln_homepage_banner
 listennotes.com###ln_side_banner
@@ -15628,6 +15629,8 @@ ping0.cc##.aditems
 pinkvilla.com###skinnerAdClosebtn
 pinkvilla.com##.skinnerAd
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
+pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .Flex_w + .Flex_w):not(:has([href*="/pin/"]))
+pinterest.com##[role="listitem"]:has(.box_k.marginTop0_1u + .box_k.marginTop100_1u):not(:has([href*="/pin/"]))
 pinterest.com##a[href*="&epik="]
 pinterpoin.com###banner-ad-1
 piraproxy.app###vpnBarUR99472
