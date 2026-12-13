@@ -8866,6 +8866,12 @@ babylonbee.com##.sticky-footer-image
 babylonbee.com##[href^="https://www.yrxtrk.com/aff_c"]
 babynamegenie.com,comparitech.com,ecaytrade.com,nbcbayarea.com,overclock3d.net,planetsourcecode.com,varsity.com,w3techs.com,wgxa.tv##.promo
 babynamegenie.com,worldtimeserver.com##.links
+bacakomik.pics###floating-bottom-banner
+bacakomik.pics###native-teaser-grid
+bacakomik.pics##.bonus-btn
+bacakomik.pics##.chapter-banner
+bacakomik.pics##.mid-home-banner
+bacakomik.pics##.series-mid-banner
 bacamanga.io##.bm-ad
 bacasaja.id##.no_auto_ads
 bacasaja.id##.w-100.gbrNews
@@ -9308,8 +9314,8 @@ bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
 bokepinaja.com##.happy-footer-mobile
 bokepinaja.com##.simple-banner
+bokepinaja.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
 bokepinaja.com,video.pejuanglendir.site##.happy-sidebar
-bokepinaja.com,video.pejuanglendir.site##.happy-under-player
 bokepinaja.com,video.pejuanglendir.site##.happy-under-player-mobile
 bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com,otosia.com###in-image-ads
 bola.net,dream.co.id##.dfp-bframe-cont
@@ -9385,8 +9391,8 @@ boots.com###criteoSpContainer
 boots.com##.oct-listers-hits__item:has(.oct-teaser__listerCriteoAds)
 bootyheroes.com##.cross-promo-bnr
 boredbro.com###AdBox728
-bosku21.help,sangetods.net##.active.adde_modal-overlay
-bosku21.help,sangetods.net##.adde_modal_detector-show.adde_modal_detector
+bosku21.help,lendirmania.com,sangetods.net##.active.adde_modal-overlay
+bosku21.help,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
 bossip.com##.fsb-desktop
 bossip.com##.fsb-toggle
 bossip.com##.ione-ve__player-wrapper
@@ -10774,9 +10780,9 @@ dicoall.com##.googleAdMain
 dicoall.com##.sidebarListMenu > button:has([class^="item_adsMark"])
 dicoall.com##[href^="/ads/"]
 dicrotin.fun##.bulletinwp-bulletin-item
-dicrotin.fun##.happy-section
-dicrotin.fun##.video-block-happy
-dicrotin.fun##.video-block-happy-absolute
+dicrotin.fun,lendirmania.com##.happy-section
+dicrotin.fun,lendirmania.com##.video-block-happy
+dicrotin.fun,lendirmania.com##.video-block-happy-absolute
 dict.cc###adrig
 dict.cc###recthome
 dict.cc###recthomebot
@@ -12799,6 +12805,8 @@ ice.hockey##.ice_ner
 ice.hockey##.ice_werbung
 icegay.tv##.b-secondary-column__randoms
 iceporn.com##.furtherance
+iceporn.com,iceporn.net##.drt-spot-bottom-box
+iceporn.com,iceporn.net##.drt-spot-box
 icetranny.com,machogaytube.com,machotube.tv,shemaleporntube.tv##.b-randoms-col
 icodrops.com##.Feature-Line
 icon-icons.com###bsa-placeholder-search
@@ -13392,6 +13400,11 @@ juragan.film##.idmuvi-topplayer
 juragan.film##.pop-overlay
 juraganfilm.icu##.mfp-inline-holder.mfp-s-ready.mfp-container
 juraganfilm.icu##.mfp-ready.mfp-with-zoom.mfp-no-margins.mfp-img-mobile
+jurnalfaktual.id##.ad-wrap
+jurnalfaktual.id##.elementor-widget-foxiz-ad-script
+jurnalfaktual.id##.f-slideup
+jurnalfaktual.id##.top-site-ad
+jurnalfaktual.id##.widget-ad-script
 jurnalisindonesia.id##.nkt__stick
 just-dice.com##.realcontent
 just-food.com,railway-technology.com,retail-insight-network.com,verdict.co.uk##.gdm-orange-banner
@@ -13759,7 +13772,7 @@ kuronime.sbs###aiklantengah
 kuronime.sbs##aside[aria-label="Sponsor"]
 kuronime.sbs##div[id^="teaser"]
 kuronime.sbs##div[role="dialog"][aria-label="Sponsor"]
-kuronime.sbs,reborn.layarwibu.com##a[rel~="sponsored"]
+kuronime.sbs,pusatfilm21info.com,reborn.layarwibu.com##a[rel~="sponsored"]
 kuyhaa.id###gp-download-wrapper
 kuyhaa.id##.ad-link-buttons
 kuyhaa.me##div[data-nosnippet] a[target="_blank"] input[type="image"]
@@ -13810,6 +13823,9 @@ lawandcrime.com,mediaite.com##.o-promo-unit
 lawandcrime.com,mediaite.com##.sidebar-hook
 laweekly.com##.law_center_ad
 lawinsider.com##.section-inline-partner-ad
+layarwarna21.se###bannerplayer-wrap
+layarwarna21.se,sobatmov.xyz##.idmuvi-floatbanner
+layarwarna21.se,sobatmov.xyz##.idmuvi-topbanner-aftermenu
 lazada.co.id,lazada.co.th,lazada.com.my,lazada.com.ph,lazada.sg,lazada.vn##.pdp-block__product-ads
 lbcgroup.tv##.ScriptDiv
 lcpdfr.com###ipsLayout_mainArea > .uBlockBrokeOurSiteIpsAreaBackground
@@ -13839,6 +13855,7 @@ legacy.com##.displayOverlay1
 legit.ng##.c-adv--video-placeholder
 legit.ng,tuko.co.ke##.l-adv-branding__top
 lemonde.fr##.dfp__container
+lendirmania.com##.happy-player-beside
 lensaindonesia.com###idcomboard1.com-728x90
 lensaindonesia.com###idcomright1.com-300x250
 lensaindonesia.com###idcomright2.com-300x250
@@ -16638,6 +16655,7 @@ semiconductor-today.com##.Horiba-banner
 semiconductor-today.com##.headermiddle
 semiconductor-today.com##.teaserexternal.teaser
 semiengineering.com##.sp_img_div
+semikeren.site###filmoncereklam
 semprot.com##.jual_tetek
 semprot.com##.semprotnenenmontok_2
 semprot.com##img[data-ad]
@@ -16890,8 +16908,6 @@ soaphub.com##.sh-sh_inpost_5
 soaphub.com##.sh-sh_inpost_6
 soaphub.com##.sh-sh_postlist_2_home
 sobatmov.xyz##.idmuvi-banner-aftercontent
-sobatmov.xyz##.idmuvi-floatbanner
-sobatmov.xyz##.idmuvi-topbanner-aftermenu
 soccer24.com###box-over-content-a
 soccer24.com##.zone
 soccerbase.com###ball_splash_holder
@@ -18199,7 +18215,9 @@ tvonenews.com##.slotiklan-320x100
 tvonenews.com,viva.co.id##.slotiklan-custom-desktop
 tvrinews.com##.ad-wing-left.ad-wing
 tvrinews.com##.ad-wing-right.ad-wing
+tvrinews.com##.border-gray-100.border-b.bg-white.py-2.justify-center.flex
 tvrinews.com##.lg_ads
+tvrinews.com##div.overflow-hidden.rounded-xl.bg-gray-100
 tvrinews.com##img[alt="Iklan"]
 tvtropes.org###asteri-sidebar
 tvtropes.org###mobile_1
