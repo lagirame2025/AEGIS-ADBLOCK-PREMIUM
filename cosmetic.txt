@@ -7998,7 +7998,7 @@
 .adslot-billboard
 .adslot-feature
 .adslot-inline-wide
-01nonton.com,bioskop45.com,drakorindo.tv,idbioskop.com,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
+01nonton.com,bioskop45.com,drakorindo.tv,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
 01ntn.cc##[href^="https://goratu.site"]
 01ntn.top###banlogo
 01ntn.top###topban
@@ -8502,7 +8502,7 @@ animeindo.id##.nyaa728
 animeindo.net###sct_banner_top
 animeindo.net###videoad1
 animeindo.video##.in_up_ad-area
-animekhor.org,animexin.top,oploverz.best###overplay
+animekhor.org,animexin.top###overplay
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##img[alt="bengkulutoto" i]
 animekompi.web.id##.cads
@@ -8550,7 +8550,7 @@ apartmenttherapy.com##.StickyFooter
 apartmenttherapy.com##.pov_recirc__ad
 apexcharts.com###revealDemandbaseAwarenesAnimationContainer
 apexcharts.com,ar12gaming.com##.featured-sponsor
-apk.miuiku.com,lewat.club##.klikdisini
+apk.miuiku.com##.klikdisini
 apkaward.com##.bidgear728
 apkaward.com##.btcccc
 apkcombo.com##.calc-container
@@ -8837,7 +8837,7 @@ avweb.com##.avweb-home-leader
 avxhm.se##[data-localize]:has(a[href^="https://canv.ai/"])
 awealthofcommonsense.com###block-9
 awesomeopensource.com##.adsense_uas
-awsubs.id,bioskop45.com,drakorindo.tv,idbioskop.com,nonton33.net##a[href^="https://goo.gl/"]
+awsubs.id,bioskop45.com,drakorindo.tv,nonton33.net##a[href^="https://goo.gl/"]
 axios.com##.shortFormNativeAd
 axn-asia.com,onetvasia.com##.pane-dart-dart-tag-300x250-rectangle
 ayobandung.com,ayojakarta.com,hops.id,jawapos.com,pikiran-rakyat.com,resepkoki.id###cont-megabillboard
@@ -9881,8 +9881,8 @@ cined.com##.recommended-course-card
 cinemablend.com##.hawk-deal-widget-container
 cinemaexpress.com##.widget-container-133
 cinemaindo.com##.adstops
-cinemaindo.com,film-ganool.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,realmscans.com###teaser2
-cinemaindo.com,film-ganool.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,realmscans.com###teaser1
+cinemaindo.com,ganool.nl,ganool.ph,isekaisubs.web.id,luciferdonghua.in,realmscans.com###teaser2
+cinemaindo.com,isekaisubs.web.id,luciferdonghua.in,mangashiro.net,realmscans.com###teaser1
 cinemapee.com##.button
 circleid.com##.sponsoredTopicCard
 circleid.com##[style*="300px;"]
@@ -10245,7 +10245,6 @@ cosmeticsbusiness.com##.a1vert
 cosmeticsbusiness.com##.a1vert-inner
 cosmeticsbusiness.com##.modal-overlay
 cosmic345.co##.mlb
-cosmogirl.co.id##.bnr
 cosmopolitan.in##.adMainWrp
 cosmopolitan.in,indiatodayne.in,miamitodaynews.com##.adtext
 costco.ca##[data-bi-placement="Criteo_Product_Display_Page_Espot"]
@@ -11481,7 +11480,6 @@ filext.com###b2c
 filext.com###b4c
 filext.com###ba1c
 filext.com##.a
-film-ganool.com##.random
 filmbooster.com,ghacks.net##.box-banner
 filmdaily.co##.fd-article-sidebar-ad
 filmdaily.co##.fd-article-top-banner
@@ -11493,7 +11491,6 @@ filmibeat.com##[class^="oiad"]
 filmibeat.com,gizbot.com,oneindia.com##ul > li:has(> div[id^="taboola-mid-home-stream"])
 filmku.net##.clearfix.act2-970x90:nth-of-type(1)
 filmku.net##.clearfix.act2-970x90:nth-of-type(3)
-filmnikmat.bar,semikeren.bar###fadeinbox
 filtercams.com###bannerFC
 fimela.com##.py-4.banner
 fimfiction.net##.sponsor-reminder
@@ -12817,7 +12814,6 @@ icon-icons.com##.apu-mixed-packs
 icon-icons.com##.istock-container
 iconeye.com###topheaderadvert
 icons8.com##.carbon-card-ad__loader
-idbioskop.com##.mag-adver-part
 idfl.me###fancybox-overlay
 idfl.me##[href="http://bit.ly/adsvbola"]
 idfl.me##[id^="yui-gen"].postcontainer
@@ -12848,8 +12844,6 @@ ign.com##.pgOutstream
 ign.com##.wiki-bobble
 ign.com,mashable.com,pcmag.com##.zad
 igo-bokep.bond###GLOBAL-ADS-CLOSE
-igo-bokep.bond###GLOBAL-ADS-FLOAT
-igo-bokep.bond###GLOBAL-ADS-OVERLAY
 igo.desu.xxx##[href^="https://tinig22.com/"]
 igo.desu.xxx##main div.my-2:has(a[target="_blank"][rel*="nofollow"])
 igo.desu.xxx##uads_300x250
@@ -13545,10 +13539,6 @@ kijiji.ca##[data-testid="adsense-container"]
 kijiji.ca##div[class^="sponsored-"]
 kilat.com,zonajakarta.com##.ads--stick-parent-400px
 kimochi.info##.gridlove-posts > .layout-simple:has(.gridlove-archive-ad)
-kingbokep.media###_0xAbModal
-kingbokep.media##img[src*=".gif"]:not(div[class*="video"] > img)
-kingbokep.media##img[src*=".webp"]:not(div[class*="video"] > img)
-kingbokep.media##video[src*=".webm"]:not(div[class*="video"] > img)
 kingmodapk.net,online-calculator.org##[style*="height:300px"]
 kingmods.net##[data-ad-wrapper-slot]
 kingmods.net##[x-data="nativeAd"]
@@ -13882,7 +13872,6 @@ letssingit.com##.lai_desktop_header
 letssingit.com##.lai_desktop_inline
 letterboxd.com##.upgrade-kicker
 levelgeeks.com###sticky-banner
-lewat.club##[href^="https://manjur.id/search.php"]
 lewdgamer.com##div[id^="spot-"]
 lewdgames.to,otomi-games.com,ryuugames.com##[href^="https://golove.ai/"]
 lewdninja.com##.stargate
@@ -17152,11 +17141,6 @@ straitstimes.com###below-article-thumbnails-0
 straitstimes.com##.article-ads-wrapper
 stratechery.com##.wp-image-20421
 strategicenergy.eu##.et_pb_text_inner > [href] > [src]
-streambola.group###floating_banner_top
-streambola.group###popupklan
-streambola.group###popupklanfooter
-streambola.group##.banner__item
-streambola.group##.inline-banner
 streamed.pk,streamed.st,streami.su##div[role="alert"]
 streamingmedia.com##.expand
 streams.tv###flowerInGarden
@@ -17206,8 +17190,10 @@ suara.com##div#adds-top
 suara.com##div.placeholder_pariwara
 suara.com,tribunnews.com###anchorads
 suffolknewsherald.com###story_one_by_one_group
-sukasex.net,sukasex.tv###cgb7-popup
-sukasex.net,sukasex.tv###muvi-tg-popup
+sukasex.net###cgb7-popup
+sukasex.net###muvi-tg-popup
+sukasex.tv###cgb7-popup
+sukasex.tv###muvi-tg-popup
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 suki48.web.id##.iklanSUKI
 sumanasa.com##.adcontent
@@ -18509,8 +18495,6 @@ videosection.com##.invideo-native-adv
 videosection.com##.player-detail__banners
 videosection.com##.video-item--a
 videosection.com##.video-item--adv
-videye.pro###welcome-message
-videye.pro##[style^="position: fixed;"]
 videyindo.space###customPopupOverlay
 videyindo.space##.playeroverlay
 viexx.com##.info-banner
