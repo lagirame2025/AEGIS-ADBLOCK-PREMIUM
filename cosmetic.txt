@@ -8552,6 +8552,7 @@ apexcharts.com,ar12gaming.com##.featured-sponsor
 apk.miuiku.com##.klikdisini
 apkaward.com##.bidgear728
 apkaward.com##.btcccc
+apkcombo.com##.ak-ad
 apkcombo.com##.calc-container
 apkcombo.com##.diseanmevrtt
 apkcombo.com##[style="margin-bottom: 10px; max-height: 260px; min-height: 260px; overflow: hidden"]
