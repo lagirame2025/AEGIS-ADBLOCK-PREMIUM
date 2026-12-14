@@ -8128,8 +8128,8 @@
 6abc.com,abc11.com,abc13.com,abc30.com,abc7.com,abc7chicago.com,abc7news.com,abc7ny.com##.leaderboard2
 6abc.com,abcnews.com,economictimes.indiatimes.com,goodmorningamerica.com##.taboola
 7mmtv.sx##.player-overlay
-7mmtv.sx,7tv045.com,7tv047.com##.a-d-block
-7mmtv.sx,7tv045.com,7tv047.com##.set_height_250
+7mmtv.sx,7tv047.com##.a-d-block
+7mmtv.sx,7tv047.com##.set_height_250
 80.lv##[class*="BrndngBigPrm_"]
 80.lv##[class*="ImgPrmo"]
 80.lv##[id^="Image_bner_"]
@@ -8225,7 +8225,6 @@ adn.com##.adn-adwrap
 adn.com,businessoffashion.com,irishtimes.com##.arcad-feature
 adsoftheworld.com##.tracking-widest
 adult-sex-games.com###skyscraper
-adultcomixxx.com##[href^="https://join.hentaisex3d.com/"]
 adultdvdempire.com##a[href*="?partner_id="][href*="&utm_"]
 adultgamescollector.com,adultgamesworld.com,porngames.tv###slideApple
 adultgamesworld.com##.masonry-layout__panel:has(a[href^="https://access-the-website.com/"])
@@ -11517,7 +11516,6 @@ fintechnews.sg##.ad-banner-a-mobile
 firmwarefile.com###spon
 firstforwomen.com##.article-content__sponsored_tout_ad___1iSJm
 firstforwomen.com##div[class^="article-content__www_ex_co_video_player_"]
-firstincest.com,hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
 firstpost.com##.bn-add
 firstpost.com##.mblad
 firstpost.com##.newadd
@@ -11958,8 +11956,6 @@ garticphone.com##.jsx-2397783008
 garticphone.com##.jsx-3256658636
 gasbuddy.com###divSky
 gault-millau.nl,gaultmillau.be,gaultmillau.lu##.off-brand
-gay-streaming.com,gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-gay-streaming.com,gayvideo.me##.sgpb-popup-overlay
 gay.bingo##.ad-w
 gay.bingo##.adv-wrapper
 gay.bingo##.player-section__ad-b
@@ -11989,6 +11985,8 @@ gays-cruising.com##.m-row.h_335
 gays-cruising.com##.w-100.h_250
 gayvegas.com###background
 gayvegas.com,geekhistory.com,looktothestars.org,nintandbox.net,plurk.com,thebarentsobserver.com,tolonews.com,torquenews.com,webtor.io##.adsense
+gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
+gayvideo.me##.sgpb-popup-overlay
 gazette.com##.tnt-section-sponsored
 gbnews.com##.ad--billboard
 gbnews.com##.sticky-banner-wrapper
@@ -12553,6 +12551,7 @@ hentaicity.com##.detail-side-bnr
 hentaicomics.pro##.single-portfolio:has(.xxx-banner)
 hentaicovid.com##div[class^="banner-"]
 hentaidude.xxx##.ai_widget
+hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
 hentaiff.com###overplay
 hentaiff.com##div[id^="teaser"]
 hentaiforce.net##.hf-btn-special
@@ -13312,7 +13311,6 @@ javtiful.com##.p-0[style="margin-top: 0.45rem !important"]
 javtiful.com##.v3sb-box
 javtorrent.me##div[style^="width:728px; height: 90px;"]
 javtrailers.com###popunderLinkkkk
-javur.com##.ad-h250
 javvr.net##.jplayerbutton
 javxxx.me##.video-img:has(> #next-to-video-1)
 javynow.com##.banner-player
@@ -13529,6 +13527,9 @@ kickasstorrents.to##.dssdffds
 kickasstorrents.to##a[href^="/download/"]
 kids-in-mind.com##.AdvallyContainer
 kidspot.com.au##.secondary-video
+kiiitv.com##.old-ad
+kiiitv.com##.old-taboola
+kiiitv.com##.old-universal-ad
 kijiji.ca##.adChoices-804693302
 kijiji.ca##.gqNGFh
 kijiji.ca##.jOwRwk
