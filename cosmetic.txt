@@ -14821,7 +14821,9 @@ nationalworld.com##.bfQGof
 nationalworld.com,scotsman.com##.dmpu-item
 nationtalk.ca##.partner-slides
 nationthailand.com##.ads-billboard
+nationthailand.com##.ads-inarticle-1
 nationthailand.com##.ads-inarticle-2
+nationthailand.com##.ads-sticky-1
 nationthailand.com##.light-box-ads
 nativeplanet.com##span[class^="oiad-txt"]
 natlawreview.com##.block-content-ad_block
