@@ -8612,11 +8612,11 @@ archaeologymag.com###tnp-leads-topbar
 archdaily.com##.js-publift
 architecturesideas.com##.linkpub_right_img
 archpaper.com##.an-ads
-areakomik.com###float-ads
 areakomik.com##.komik-card.native-ad-slot
 areakomik.com##.lin-ad-img
 areakomik.com##.lin-header-ad-container
 areakomik.com##.lin-native-item.lin-ad-link
+areakomik.com,komikdoujin.com###float-ads
 arealme.com##.leader_ad_banner
 arealme.com##.lowerad
 arealme.com##div[style="margin:auto;width:100%;min-height:250px;"]
