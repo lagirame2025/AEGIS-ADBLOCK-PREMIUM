@@ -12120,6 +12120,7 @@ girlshot.net###extra-bottom
 girlsofdesire.org###gal_669
 girlswithmuscle.com##.hb-static-banner-div
 girlswithmuscle.com##.hb-video-ad
+github.com##div[data-ccr-holiday-offer-card]
 giveawayoftheday.com##.center_ab
 giveawayoftheday.com,informer.com##.top_ab
 givemesport.com##.w-promotion-offer
@@ -15643,7 +15644,6 @@ pinkvilla.com##.skinnerAd
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
 pinterest.com##[role="listitem"]:has(.box_k.marginBottom50_1u > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
 pinterest.com##[role="listitem"]:has([class="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
-pinterest.com##a[href*="&epik="]
 pinterpoin.com###banner-ad-1
 piraproxy.app###vpnBarUR99472
 piraproxy.info,unblockedstreaming.net###lbxUR99472
