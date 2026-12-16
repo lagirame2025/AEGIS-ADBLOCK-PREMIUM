@@ -10215,6 +10215,7 @@ consumerreports.org##.monetate_selectorHTML_48e69fae
 contactform7.com##.cf7com-bsa-zone
 content.techgig.com##.first-arti-banner
 content.techgig.com##.top-banner-bx
+controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 convars.com##.da14
 conversanttraveller.com###text-39
 conversanttraveller.com###widget_sp_image-28
@@ -16780,7 +16781,6 @@ simpcity.cr##.blockitsowereplaceit
 simpcity.cr##.prm-wrapper
 simpleflying.com##.ad-zone
 simpleflying.com##.an-injected
-simpleflying.com##a[rel*="sponsored"]
 simply-hentai.com##.superbanner
 simracingsetup.com##.ad-fixed-bottom
 simracingsetup.com##.cta-box
@@ -18846,6 +18846,7 @@ wikiwand.com##.article_footerStickyAd__wvdui
 wikiwand.com##.article_sectionAd__rMyBc
 wikiwand.com##.content_headerAd__USjzd
 wikiwand.com##.video-ad
+wikiwand.com##.ww-ad-space
 wikiwand.com##div[class^="footer_wrapper"]:has(> div[class^="wrapper_wrapper"] > div[class^="wrapper_cta"])
 wikiwand.com##div[class^="wrapper_wrapper"]:has(> div[class^="wrapper_cta"])
 wikiwand.com##div[class^="wrapper_wrapper"]:has(> div[id^="ezoic-pub-ad"])
@@ -18870,6 +18871,7 @@ wings.io##div > [href="https://mechazilla.io"]
 winporn.com##.cams
 winscp.net##.promo-block
 wionews.com##.ads_adsBlock__8hCp1
+wionews.com##div[class*="_adsBlock"]
 wired.com##.MobileProductCardOuter-kMqsSf
 wired.com##.should-hold-space
 wired.com##[data-testid="cne-interlude-container"]
