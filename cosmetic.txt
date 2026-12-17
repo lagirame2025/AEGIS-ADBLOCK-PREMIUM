@@ -16521,6 +16521,7 @@ sbenny.com##.t3-masthead
 sbnation.com##[data-concert="medium_rectangle_variable"]
 sbs.com.au##.ArticleBodyAdContainer-module__VCvGGa__articleAdPositioning
 sbs.com.au##.MuiBox-root:has(> .desktop-ads)
+sbs.com.au,thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 sbstatesman.com##div[id^="sbsta-"]
 scalemates.com##.bwx.hrspb
 scamwarners.com##.subheader:has(> ins.adsbygoogle)
@@ -17755,7 +17756,6 @@ thepiratebay3.to##.download_buutoon
 thepointsguy.com##.cardWidget
 thepointsguy.com##.favorite-cards
 thepointsguy.com##.showBb
-thepointsguy.com,wikily.gg##[aria-label="Advertisement"]
 thepopverse.com##.autoad
 theportalist.com##.right_rail_add
 theportugalnews.com##.banners-250
