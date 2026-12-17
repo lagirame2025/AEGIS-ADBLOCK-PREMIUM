@@ -1,11 +1,11 @@
 {
  "sources": {
   "https://adaway.org/hosts.txt": 6537,
-  "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt": 205916,
-  "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext": 3577,
+  "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt": 206036,
+  "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext": 3580,
   "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts": 90746,
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/popupads.txt": 0,
   "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/pro.txt": 0
  },
- "total": 247125
+ "total": 247247
 }

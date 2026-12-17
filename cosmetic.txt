@@ -15641,7 +15641,6 @@ ping0.cc##.aditems
 pinkvilla.com###skinnerAdClosebtn
 pinkvilla.com##.skinnerAd
 pinterest.com##[data-grid-item="true"]:has([data-test-id="pinrep-footer"] a[rel="nofollow"])
-pinterest.com##[role="listitem"]:has([class^="box_k"] + [class="box_k marginTop100_1u"]):not(:has([href*="/pin/"]))
 pinterest.com##[role="listitem"]:has(div[class="box_k"] > .xsDisplayFlex_k + .xsDisplayFlex_k):not(:has([href*="/pin/"]))
 pinterpoin.com###banner-ad-1
 piraproxy.app###vpnBarUR99472
@@ -16587,8 +16586,11 @@ searchcommander.com##.footer-widget
 searchcommander.com##[href^="https://www.searchcommander.com/rec/"]
 searchencrypt.com##.serp__top-ads
 searchencrypt.com##.web-result.unloaded.sr
+searchenginejournal.com###SEJ_300x250_Sidebar0-parent
+searchenginejournal.com###SEJ_300x250_Sidebar4-parent
 searchenginejournal.com###sej-pop-wrapper_v3
 searchenginejournal.com##.content-unit
+searchenginejournal.com##.middle_p_txt
 searchenginejournal.com##.sej-hello-bar
 searchenginejournal.com##.sej-ttt-link
 searchenginejournal.com##.sss2_sllo_o3
