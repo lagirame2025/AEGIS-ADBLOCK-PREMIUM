@@ -15758,7 +15758,6 @@ point2homes.com##.saved-search-banner-list
 point2homes.com,propertyshark.com###fixedban
 point2homes.com,propertyshark.com##div[style^="margin-bottom: 10px;"]
 point2homes.com,propertyshark.com##div[style^="min-height: 360px;"]
-pojoksatu.id###1548268_PojokSatu_Interstitial
 pojoksatu.id###gpt-passback-p5
 pojoksatu.id##.ads__sticky__bottom
 pokebattler.com##.curse-ad
