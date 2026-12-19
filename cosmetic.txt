@@ -11494,6 +11494,7 @@ filmku.net##.clearfix.act2-970x90:nth-of-type(3)
 filtercams.com###bannerFC
 fimela.com##.py-4.banner
 fimfiction.net##.sponsor-reminder
+finance.biggo.com##.AdSlot_container__FaFmg
 finance.yahoo.com###mrt-node-Lead-0-Ad
 finance.yahoo.com##.ad-lrec3
 finance.yahoo.com##.iframe-resizer-container:has(> iframe[data-testid="offers-cds-iframe"])
