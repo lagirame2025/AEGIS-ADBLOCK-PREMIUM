@@ -15204,6 +15204,8 @@ odditycentral.com###add_160x600
 odt.co.nz###odt-article-masthead-band
 ofansleaks.com##.happy-footer-mobile
 ofansleaks.com##.happy-related-videos-mobile
+offframe.com##.newspaper-ad-midscroll
+offframe.com##.newspaper-ad-topscroll
 officedepot.com###PromoteIqCarousel
 officedepot.com##.od-col:has(.od-product-card-region-colors-sponsored)
 officedepot.com##.od-search-criteo-banner-ads__siderail
@@ -17197,10 +17199,8 @@ suara.com##div#adds-top
 suara.com##div.placeholder_pariwara
 suara.com,tribunnews.com###anchorads
 suffolknewsherald.com###story_one_by_one_group
-sukasex.net###cgb7-popup
-sukasex.net###muvi-tg-popup
-sukasex.tv###cgb7-popup
-sukasex.tv###muvi-tg-popup
+sukasex.net,sukasex.tv###cgb7-popup
+sukasex.net,sukasex.tv###muvi-tg-popup
 sukasex.tv##.responsive-player > iframe + div[style*="z-index"]
 suki48.web.id##.iklanSUKI
 sumanasa.com##.adcontent
@@ -19067,6 +19067,9 @@ xhamster.com,xhamster.one,xhamster2.com##[class^="xplayer-banner"]
 xhamster.com,xhamster2.com##.wio-xbanner
 xhamster2.com##.wio-xspa
 xhspot.com##[data-role="sponsor-banner"]
+ximitimes.com##.ads_ads
+ximitimes.com##.bottom_fixad
+ximitimes.com##.featuredb_ad
 xing.com##article[data-qa="disco-updates-video-ad"]
 xing.com##article[data-qa="disco-updates-website-ad"]
 xing.com##div[data-qa="jobs-inline-ad"]
