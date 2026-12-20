@@ -9677,6 +9677,8 @@ cars.com##li[data-phx-id]:has([phx-value-source="sponsored_trending_search_card"
 carsales.com.au##.iompba0.iompba3:has(> .iompba0.iompba3[style="min-height: 90px;"] > div[data-targeting-pos="multibanner_1"])
 carsales.com.au##.page-header
 carsauce.com##.ad-holder
+carsauce.com##.gam-ad-responsive
+carsauce.com##[style="min-height: 250px; height: 250px;"]
 carscoops.com##.in-asd-content
 carscoops.com,gadgethacks.com,notus.org##.ad-placement
 carscoops.com,younghollywood.com##._ap_apex_ad
@@ -10388,6 +10390,7 @@ css3generator.com##.gotta-pay-the-bills
 cssbattle.dev##.sponsor-container
 cssbattle.dev,slitaz.org###sponsor
 csst.at##.max-h-48
+csst.at##a[href^="/go/"]
 csstats.gg###faceit-banner
 ctbids.com##.home-bottom-ad-container
 ctbids.com##.home-header-ad
@@ -13816,6 +13819,7 @@ law.justia.com##.rotating-leads
 lawandcrime.com##.promo-unit
 lawandcrime.com,mediaite.com##.o-promo-unit
 lawandcrime.com,mediaite.com##.sidebar-hook
+lawcommentary.com##.placements-fade-in
 laweekly.com##.law_center_ad
 lawinsider.com##.section-inline-partner-ad
 layarwarna21.se###bannerplayer-wrap
