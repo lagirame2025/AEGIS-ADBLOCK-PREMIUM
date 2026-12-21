@@ -8965,8 +8965,8 @@ beautyjournal.id##.r-1ut4w64.r-14lw9ot.css-175oi2r
 beautynesia.id##.box-ads--container
 beautynesia.id,cnnindonesia.com,detik.com,disway.id,haibunda.com##.ads-slot
 becekku.com##img[src*="blogger.googleusercontent.com"][src$=".gif"]
-becekku.com,bokepinaja.com,video.pejuanglendir.site##.happy-header
-becekku.com,bokepinaja.com,video.pejuanglendir.site##.happy-header-mobile
+becekku.com,bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-header
+becekku.com,bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-header-mobile
 beckershospitalreview.com##.moduletable > .becker_doubleclick
 becleverwithyourcash.com##.in-post-ad-wrapper
 becleverwithyourcash.com##.sidebar-ad-section
@@ -9312,11 +9312,11 @@ boingboing.net##.boing-leaderboard-below-menu
 boingboing.net##.boing-primis-video-in-article-content
 bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
-bokepinaja.com##.happy-footer-mobile
 bokepinaja.com##.simple-banner
-bokepinaja.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
-bokepinaja.com,video.pejuanglendir.site##.happy-sidebar
-bokepinaja.com,video.pejuanglendir.site##.happy-under-player-mobile
+bokepinaja.com,klikbokep.com##.happy-footer-mobile
+bokepinaja.com,klikbokep.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
+bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-sidebar
+bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-under-player-mobile
 bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com,otosia.com###in-image-ads
 bola.net,dream.co.id##.dfp-bframe-cont
 bolanas.com,bolasport.com,grid.id,gridoto.com,juara.net,motorplus-online.com##.ads__side
@@ -10901,6 +10901,7 @@ dotesports.com,progameguides.com###gg-masthead
 dotnetfiddle.net##.container-sponsor
 doujin.desu.xxx##.partner-slot-frame
 doujin.desu.xxx##[href^="https://klik.best/"]
+doujin.desu.xxx##div[style*="z-index: 2147483647"]
 doujin.desu.xxx,igo.desu.xxx##[href^="https://klik.top/"]
 doujin.desu.xxx,igo.desu.xxx##img[src*="pic.desu.xxx/content/banner/"]
 doujindesu.tv##a[href][target="_blank"] > img
@@ -13508,7 +13509,7 @@ kdnuggets.com##.kdnug-med-rectangle-ros-sidebar-2
 kebokepanku.com###close-floatadsbawah
 kebokepanku.com##a[id="tracking-url"][target="_blank"]
 kebokepanku.com##div[id^="floatads"]
-kelasmalam.net###promo-after-lapor
+kelasmalam.net,klikbokep.com###promo-after-lapor
 kentonline.co.uk##.LeaderBack
 kentonline.co.uk##.PSDRGC
 kenyans.co.ke###block-keleaderboardmenu
@@ -13581,6 +13582,7 @@ kiz10.com##.ads-medium
 kiz10.com##.box-topads-x2
 kiz10.com##.boxadsmedium
 klarna.com##a[href*="&clickarea=sponsored&"]
+klikbokep.com##.happy-footer
 klto9.com##[style^="width:336px"]
 klz9.com###aigirlfriendad
 klz9.com###list-imga center:has(> a[id^="adLink"])
