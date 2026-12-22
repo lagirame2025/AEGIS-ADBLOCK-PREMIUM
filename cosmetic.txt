@@ -1322,6 +1322,7 @@
 #adsLREC
 #adsLeft
 #adsLinkFooter
+#adsMiddle
 #adsMobileFixed
 #adsMpu
 #adsPanel
@@ -7997,7 +7998,6 @@
 .adslot-banner
 .adslot-billboard
 .adslot-feature
-.adslot-inline-wide
 01nonton.com,bioskop45.com,drakorindo.tv,indomv.net,nekopoi.care,nonton33.net,nonton789.com,nontonsub.com,zonabola.id##a[href^="http://bit.ly/"]
 01ntn.cc##[href^="https://goratu.site"]
 01ntn.top###banlogo
@@ -9648,7 +9648,7 @@ captainaltcoin.com,freedesignresources.net,utahgunexchange.com,webkinznewz.ganzw
 capwages.com,downforeveryoneorjustme.com,health.clevelandclinic.org,technomusicworld.com##.bottom-0.fixed
 carboncredits.com##.tdi_72
 carbuzz.com##.cb-video-ad-block
-carcomplaints.com,dolldivine.com,entrepreneur.com,interglot.com,news18.com,pricespy.co.nz,sourcedigit.com,telegraphindia.com##.adbox
+carcomplaints.com,dolldivine.com,entrepreneur.com,interglot.com,news18.com,pricespy.co.nz,skylinewebcams.com,sourcedigit.com,telegraphindia.com##.adbox
 cardealermagazine.co.uk##.desktop
 careerindia.com##.cmscontent-top
 careerindia.com,oneindia.com##.inhouse-content
@@ -10353,8 +10353,10 @@ crypto.news###cn-footer-sticky-placeholder
 crypto.news###cn-header-placeholder
 crypto.news##.a49292cf69626
 crypto.news##.b6470de94dc
+crypto.news##.footer-sticky-placeholder
 crypto.news##.rexas-presale
 crypto.news##.sponsored-button-group
+crypto.news##[data-rail-corner]
 cryptobriefing.com##.cbr-adband
 cryptobriefing.com##.na-item.item
 cryptocompare.com##.front-page-info-wrapper
@@ -10364,6 +10366,8 @@ cryptofeeds.news,defence-industry.eu,gamenguides.com,houstonherald.com,millennia
 cryptonews.com##.dslot
 cryptonews.com##[href^="https://rapi.cryptonews.com/"]
 cryptonews.net##.vert-public
+cryptonomist.ch##.cn-aff
+cryptonomist.ch##.cn-sec--partner
 cryptopolitan.com##.elementor-element-094410a
 cryptorank.io##.egJLJA
 cryptorank.io##.piRla
@@ -17546,6 +17550,7 @@ theblock.co##.ad-reserve
 theblock.co##.bottom-5
 theblock.co##.fixedUnit
 theblock.co##.fullWidthDisplay
+theblock.co##.home-sponsored
 theblock.co##.stickyFooter
 theblock.co##.strip-ad--top
 theblueoceansgroup.com##.av-label
@@ -18941,6 +18946,7 @@ workawesome.com###banner_wrap
 workhouses.org.uk###inner-top-ad
 worldarchitecture.org##.adv1WA1440
 worldarchitecture.org##.adv2WA1440
+worldcam.eu##.adv-webcam-wrapper
 worldcrunch.com###wc_leaderboard
 worldcrunch.com##.newspack-placeholder
 worldpopulationreview.com##.h-64
@@ -19107,6 +19113,7 @@ xpics.me##.frequently
 xpics.me##.future
 xporno.tv##div[class^="block_ads_"]
 xrares.com###nuevoa
+xrpscan.com##[data-testid="banner-ad"]
 xtube.com##.ZBTBTTr93ez9.ktZk9knDKFfB
 xtube.com##.adContainer
 xtube.com##.bm6LRcdKEZAE
@@ -19287,6 +19294,7 @@ youtube.com##.ytd-two-column-browse-results-renderer > ytd-rich-grid-renderer > 
 youtube.com##.ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer
 youtube.com##.ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer
 youtube.com##.ytp-suggested-action > .ytp-suggested-action-badge
+youtube.com##.ytp-timely-shelf-overlay
 youtube.com##yt-overlay-product-sticker
 youtube.com##ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope
 youtube.com##ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)
