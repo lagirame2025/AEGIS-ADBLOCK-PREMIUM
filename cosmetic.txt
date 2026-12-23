@@ -8407,6 +8407,7 @@ alternet.org##[id^="story_page_incontent_"]
 altfi.com##.alert
 am5.com##.ad-box-pc-3
 am5.com##.ad-box-right-pc-1
+amasian.tv##.gam-slot-placeholder
 amateur-vids.eu,bestjavporn.com,deepfucks.com,mature.community,milf.community,milf.plus##.happy-footer
 amateur-vids.eu,camgirl-video.com,mature.community,milf.community,milf.plus##.happy-under-player
 amateur8.com###A8-Under-Video
@@ -10438,6 +10439,8 @@ cutegurlz.com##.header-widget
 cutyt.com,onlineocr.net,publish0x.com##.d-xl-block
 cvs.com##.stencil-criteo-shelf
 cvs.com##cvs-shop-product-shelf-container[shelf-type*="criteoType"]
+cxtvlive.com##.cxa
+cxtvlive.com##.cxa-old
 cyberciti.biz##.amp-wp-4ed0dd1
 cyberdaily.au###mm-azk560023-zone
 cyberdaily.au,investordaily.com.au##.b-topLeaderboard
@@ -11389,6 +11392,10 @@ fapello.com##.barbie_desktop
 fapello.com##.barbie_mobile
 fapeza.com##.azz_div
 fapeza.com##.navbar-item-sky
+fapfolder.club##.global-promo-banner
+fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
+fapfolder.club##a[href^="https://undress.cc/"]
+fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 fapnado.com##[class^="xpot"]
 fapnado.com,fapnado.xxx##.zpot-horizontal
 fapnado.com,fapnado.xxx##.zpot-vertical
@@ -15457,6 +15464,8 @@ pbs.org##.production-and-funding:has(.sponsor-info-link)
 pbs.org##.sidebar__logo-pond
 pc-builds.com###pushdown_placeholder
 pc-builds.com##.mon-holder
+pcbshopper.com##.textwidget > div[style]:has(> a[rel="sponsored"])
+pcbshopper.com##.well > aside.enhanced-text-widget:has(> div > a[rel="sponsored"])
 pcgamebenchmark.com##.evolve-cta
 pcgamebenchmark.com##.nova_wrapper
 pcgamebenchmark.com,pcgamesn.com,pockettactics.com,thedigitalfix.com,wargamer.com###nn_astro_wrapper
@@ -18759,6 +18768,7 @@ webtoolhub.com##.hdShade > div
 webtoolhub.com##.wth_zad_text
 webtools.fineaty.com##div[class*=" hidden-"]:has(.adsbygoogle)
 webtoon.xyz##.c-sidebar
+weebcentral.com##.relative:has(> a[rel~="sponsored"])
 weekender.com.sg###text-17
 weescorts.com##.bulletinwp-bulletins
 weisradio.com##.wp-image-931153
