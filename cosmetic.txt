@@ -11393,7 +11393,7 @@ fapello.com##.barbie_mobile
 fapeza.com##.azz_div
 fapeza.com##.navbar-item-sky
 fapfolder.club##.global-promo-banner
-fapfolder.club##a[href^="https://adsbrothermonnk.lat/"]
+fapfolder.club##a[href^="https://adsbrothermonnk"]
 fapfolder.club##a[href^="https://undress.cc/"]
 fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
 fapnado.com##[class^="xpot"]
@@ -15459,6 +15459,7 @@ pastpapers.co##.sticky-bottom
 pastpapers.co##[href="https://papafy.com"]
 pasty.info##img[aria-label="Aliexpress partner network affiliate Link"]
 pasty.info##img[aria-label="Ebay partner network affiliate Link"]
+patchtv.com##.patchtv-preroll
 patents.justia.com##.jcard[style="min-height:280px; margin-bottom: 10px;"]
 patient.nimblerx.com###flt-pv-1 > div
 patio.so##[href="https://www.flexpowertools.com/"]
