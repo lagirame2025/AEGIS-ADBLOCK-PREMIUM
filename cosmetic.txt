@@ -19281,6 +19281,8 @@ yesasia.com##.advHr
 yeswegays.com##.thumb_spots
 yidio.com##.tt
 yiv.com##.GUIAdvertisement
+ylnime.com##.ylnime-ad-mid-grup
+ylnime.com##.ylnime-ad-wrapper
 ynetnews.com##.iframe-script
 yodobashi.com##.srcResultPromotionItem
 yopmail.com,yopmail.fr,yopmail.net##.pindexhautctn
