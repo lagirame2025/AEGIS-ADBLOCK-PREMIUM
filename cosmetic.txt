@@ -9027,7 +9027,7 @@ beritasiber.com##.ads-parallax
 beritasiber.com##.parallaxads
 beritasiber.com##.parallaxads-box
 beritasiber.com##.sticky-ads-bottom
-beritatotabuan.com,infodesanews.com##.newkarma-core-topbanner
+beritatotabuan.com,infodesanews.com,realita.co,tegas.co##.newkarma-core-topbanner
 bernama.com##.tracked-banner
 bernama.com##a[class^="banner_photo_"]
 best-faucets.com,transfermarkt.co.uk,transfermarkt.com##.werbung
@@ -9314,11 +9314,11 @@ boingboing.net##.boing-leaderboard-below-menu
 boingboing.net##.boing-primis-video-in-article-content
 bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
 bokepbox.co,pukihot.surf##a[target*="blank"]:has(img)
-bokepinaja.com##.simple-banner
 bokepinaja.com,klikbokep.com##.happy-footer-mobile
 bokepinaja.com,klikbokep.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
 bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-sidebar
 bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-under-player-mobile
+bokepinaja.com,newbokepapp.site##.simple-banner
 bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com,otosia.com###in-image-ads
 bola.net,dream.co.id##.dfp-bframe-cont
 bolanas.com,bolasport.com,grid.id,gridoto.com,juara.net,motorplus-online.com##.ads__side
@@ -9739,7 +9739,7 @@ centurylink.net###sc_home_header_banner
 ceo.ca##.ceoBanner
 ceoexpress.com###kalamazooDiv
 ceoexpress.com##.widgetContentIfrWrapperAd
-ceposonline.com##div[data-ad-slot]
+ceposonline.com,jagosatu.com##div[data-ad-slot]
 ceposonline.com,jawapos.com,prokal.co##[id^="home-ad-"]
 ceritaseksindo.org##.banner-float-bottom
 cfoc.org###top_custom_banner
@@ -12327,6 +12327,7 @@ gridinsoft.com##[data-report-ad]
 gridoto.com###div-Inside-Medium-Rectangle
 gridoto.com###stickyFooterAdContainer
 gridoto.com##.ads-liftdown
+gridoto.com##.ads__middle
 gridoto.com##.ads__stick__fluid--left
 gridoto.com##.ads__stick__fluid--right
 gridoto.com##.ads__stick__wrap
@@ -13065,9 +13066,9 @@ infobel.com##.results-top-banner-container
 infobetting.com##.ibBanner
 infodesanews.com##.newkarma-core-banner-aftercontent
 infodesanews.com##.newkarma-core-banner-beforecontent
-infodesanews.com##.newkarma-core-banner-insidecontent
-infodesanews.com##.newkarma-core-floatbanner-left
-infodesanews.com##.newkarma-core-floatbanner-right
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-left
+infodesanews.com,realita.co,tegas.co##.newkarma-core-floatbanner-right
+infodesanews.com,tegas.co##.newkarma-core-banner-insidecontent
 infoplease.com##.block--ip-radix-pwmedrect
 infoplease.com##.med-rect-ad-container
 infoq.com##.f_spbox_top_1
@@ -13370,18 +13371,25 @@ jokersupdates.com##.container_contentrightspan
 journalarta.com##.ja-ad-after-content
 journalarta.com##.ja-ad-article-sky
 journalarta.com##.ja-ad-below-article
+journalarta.com##.ja-ad-billboard-top
+journalarta.com##.ja-ad-hanging-left
 journalarta.com##.ja-ad-hanging-right
 journalarta.com##.ja-ad-header-banner
 journalarta.com##.ja-ad-in-content
+journalarta.com##.ja-ad-in-content-2
+journalarta.com##.ja-ad-in-content-3
 journalarta.com##.ja-ad-infeed
 journalarta.com##.ja-ad-leaderboard
+journalarta.com##.ja-ad-leaderboard-wrap
 journalarta.com##.ja-ad-matched
+journalarta.com##.ja-ad-page-end
 journalarta.com##.ja-ad-sidebar-3
 journalarta.com##.ja-ad-sidebar-left
 journalarta.com##.ja-ad-sidebar-single
 journalarta.com##.ja-ad-slot
 journalarta.com##.ja-ad-sticky-hbar
 journalarta.com##.ja-sidebar-hanging-lane
+journalarta.com##.ja-sw-ad
 journalarta.com##.ja-wpush-show
 journeybytes.com,thebeaverton.com,thisisanfield.com,unfinishedman.com,vice.com,windowsreport.com##.ai-viewport-1
 journeyjunket.com##.content-container-after-post
@@ -14933,6 +14941,7 @@ newatlas.com###native_index_desktop
 newatlas.com###native_index_desktop_1
 newatlas.com##.Page-above-content
 newatlas.com##.Page-aside
+newbokepapp.site##dialog#spp-popup
 newegg.com##.item-sponsored-box
 newegg.com##.negspa-brands
 newegg.com##.sponsored-brands
@@ -15740,6 +15749,7 @@ planningportal.co.uk##.HeaderAdArea__HeaderAdContainer-sc-1lqw6d0-0
 play.typeracer.com##.newNorthWidget
 play.typeracer.com##td:has(> .newEastWidget)
 play.usatoday.com##.zdFVI1__zdFVI1
+play1.bigdood.asia,tantecentil.fans##div[style*="z-index: 999999"]
 playbuzz.com##.ad-top-1-wrapper
 playbuzz.com##.pb-site-player
 playbuzz.com##.stickyplayer-container
@@ -17202,6 +17212,8 @@ stuff.tv##.c-ad--mpu-bottom
 stuff.tv##.c-ad--mpu-top
 stuff.tv##.c-video-ad__container
 stupiddope.com##.text-6
+stwindo.tokyo##a[href="https://m.teknolur.eu.org/tele"]
+stwindo.tokyo##div[style*="z-index: 9999"]
 stylecraze.com##.fx-flying-carpet
 stylist.co.uk##.advert-slot
 suara.com###div-ad-dbt
@@ -17232,6 +17244,9 @@ sun-sentinel.com###stnWrapperDiv
 sun-sentinel.com##.trb_sf_hl
 sundayworld.co.za##.placeholderPlug
 sundayworld.co.za##.spnsorhome
+sundul.com##li:has(> a[href="https://merchmallow.co/"])
+sundul.com##li:has(> a[href="https://whisperinghoop.com/"])
+sundul.com##section:has(> div > a[href="https://playing.sundul.live/"])
 sunporno.com###atop
 sunporno.com###footer_a
 sunporno.com##.a-block
@@ -17315,7 +17330,6 @@ tampafp.com##.sticky-inside-pad
 tampafp.com##.tampa-widget
 tandfonline.com###pbgrd-skyscraper
 tantecentil.fans##.popup-overlay
-tantecentil.fans##div[style*="z-index: 999999"]
 tapatalk.com###relatedblogbar
 target.com##.h-position-fixed-bottom
 target.com##[data-module-type="GlobalRecommendedProducts"]:has(> [data-test*="sponsored_items"])
@@ -17441,6 +17455,7 @@ teenpornvideo.fun##.full-ave
 teenpornvideo.fun##.sponsor-link-desk
 teenpornvideo.fun,youteenporn.net##.sponsor-link-mob
 teensforfree.net##.bst1
+tegas.co##.newkarma-core-floatbanner-footer
 tehrantimes.com##a[href^="/redirect/ads/"]
 tejanonation.net##.wpcnt
 tek.id##.ads-popup__inner
