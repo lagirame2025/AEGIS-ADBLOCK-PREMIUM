@@ -8061,6 +8061,7 @@
 2fa.live###ads_row
 2fa.live##.not_vn
 2fa.live##[alt="Advertisement"]
+2ip.io##[src^="https://static.2ip.io/banners/"]
 2ip.me##.menu_banner
 2oceansvibe.com,asianlemansseries.com,invictaracing.com,speedcafe.com,travelweekly.com##.partners
 2oceansvibe.com,pocketgamer.biz###skin
@@ -8127,8 +8128,10 @@
 6abc.com,abc11.com,abc13.com,abc30.com,abc7.com,abc7chicago.com,abc7news.com,abc7ny.com##.leaderboard2
 6abc.com,abcnews.com,economictimes.indiatimes.com,goodmorningamerica.com##.taboola
 7mmtv.sx##.player-overlay
-7mmtv.sx,7tv047.com##.a-d-block
-7mmtv.sx,7tv047.com##.set_height_250
+7mmtv.sx,7tv066.com##.a-d-block
+7mmtv.sx,7tv066.com##.set_height_250
+7mmtv.sx,7tv066.com##[href="https://19sex.live/"]
+7mmtv.sx,7tv066.com##[href^="https://lovescape.com/"]
 80.lv##[class*="BrndngBigPrm_"]
 80.lv##[class*="ImgPrmo"]
 80.lv##[id^="Image_bner_"]
@@ -10003,21 +10006,11 @@ cnnindonesia.com,detik.com,haibunda.com,insertlive.com##.paradetail
 cnnindonesia.com,detik.com,insertlive.com,socolivezbd.tv##.footer_banner
 cnnindonesia.com,haibunda.com##.parallax1
 cnx-software.com###fixeddbar
-cnx-software.com###text-10
-cnx-software.com##.gsonoff
-cnx-software.com##.widget_text.widget:has([href*="?utm"])
 cnx-software.com##[href*="aliexpress.com/item/"]
-cnx-software.com##[href*="banner"]
-cnx-software.com##[href*="url2.cnx-software.com/"]
-cnx-software.com##[href*="url3.cnx-software.com/"]
-cnx-software.com##[href="https://www.youyeetoo.com/"]
 cnx-software.com##[href^="https://ugoos.com/"]
-cnx-software.com##[href^="https://url4.cnx-software.com/"]
+cnx-software.com##[href^="https://url5.cnx-software.com/"]
 cnx-software.com##[href^="https://www.aliexpress.com/"]
-cnx-software.com##[href^="https://www.armdesigner.com/"]
-cnx-software.com##[href^="https://www.mekotronics.com/"]
 cnx-software.com##[href^="https://www.rikomagic.com/"]
-cnx-software.com##a[href^="https://rock.sh/"]
 cnx-software.com##img[alt="ArmSoM CM5 - Raspberry Pi CM4 alternative with Rockchip RK3576 SoC"]
 cnx-software.com##img[alt="Cincoze industrial GPU computers"]
 cnx-software.com##img[alt="I-PI SMARC Intel Amston Lake devkit"]
@@ -10026,9 +10019,6 @@ cnx-software.com##img[alt="Orange Pi Amazon Store"]
 cnx-software.com##img[alt="ROCK 5 ITX RK3588 mini-ITX motherboard"]
 cnx-software.com##img[alt="Radxa ROCK 5C (Lite) SBC with Rockchip RK3588 / RK3582 SoC"]
 cnx-software.com##img[alt="Rockchip RK3568/RK3588 and Intel x86 SBCs"]
-cnx-software.com,cryptoreporter.info###text-27
-cnx-software.com,cryptoreporter.info,net-load.com###text-26
-cnx-software.com,newtimes.co.rw,sammobile.com##.header-top
 coachhuey.com##a[href^="https://www.hudl.com"]
 coasttocoastam.com##.component-header-ad
 cobisnis.com##.banner-section
@@ -10353,7 +10343,9 @@ cryptorank.io##a[href="https://aitechpad.io"][target="_blank"]
 cryptorank.io##a[href^="https://cryptorank.io/earn/"][target="_blank"]
 cryptorank.io##a[href^="https://cryptorank.io/insights/research/"][target="_blank"]
 cryptorank.io##a[href^="https://nft.chaingpt.org/events/"][target="_blank"]
+cryptoreporter.info###text-27
 cryptoreporter.info##.widget_wpstealthads_widget
+cryptoreporter.info,net-load.com###text-26
 cryptoreporter.info,palestinechronicle.com##.mh-header-widget-2
 cryptoslate.com##.hypelab-container
 cryptoslate.com##.top-sticky
@@ -11760,6 +11752,7 @@ freemalaysiatoday.com##.ads-dynamic-desktop
 freemalaysiatoday.com##.ads-medium-desktop
 freemalaysiatoday.com##.ads-tall-desktop
 freemovies.tv##.publis-bottom
+freenote.biz,pornpassword.xyz##a > img[src^="https://i.postimg.cc/"]
 freeones.com##.banner-placeholder
 freeones.com##.js-track-event
 freeonestube.com##div[style="min-height: 250px"]
@@ -13067,7 +13060,6 @@ inilah.com##.mui-style-za8aav
 inilah.com##div.mui-style-b34tjk
 inilah.com##div[style="height:278px;width:100%;background-color:#efefef;display:flex;align-items:center;justify-content:center;gap:1px"]
 inilah.com,kompasiana.com###anchormasklink
-inkbotdesign.com##img[decoding="async"]
 inlandvalleynews.com##.widget_goodlayers-1-1-banner-widget
 inoreader.com###sinner_container
 inquinte.ca##.unit-block
@@ -14661,6 +14653,7 @@ myanimelist.net##[src*="/c/img/images/event/"]
 mybanktracker.com###article-content > .lazyloaded
 mybib.com###footer > div
 mybroadband.co.za##.box-sponsored
+mybrowseraddon.com##.section-a
 mycoloradoparks.com##.pt-header-offset
 mydorpie.com###imgbcont
 mydorpie.com##.rbancont
@@ -14970,6 +14963,7 @@ newsweek.com##[data-mgid-container="true"]
 newswiretoday.com,przoom.com##.sponsortd
 newtimes.co.rw##.nt-horizontal-ad
 newtimes.co.rw##.nt-vertical-ad
+newtimes.co.rw,sammobile.com##.header-top
 newyorker.com##div[class^="StickyHeroAdWrapper-"]
 newzit.com##.big_WcxYT
 nextdoor.com###ad
