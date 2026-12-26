@@ -11900,6 +11900,8 @@ games2jolly.com###leaderboard_area_home
 games2jolly.com##.ads_310_610_sidebar_new
 gamesadshopper.com,varsity.co.uk##.AD
 gamescensor.com###HTML6
+gamesdb.launchbox-app.com###gamesdb-game-overview
+gamesdb.launchbox-app.com##.nitro-ad-placement
 gamesfree.com###banner-top1
 gamesfree.com###banner300
 gamesfree.com##.feat-coll
@@ -14657,6 +14659,7 @@ mybrowseraddon.com##.section-a
 mycoloradoparks.com##.pt-header-offset
 mydorpie.com###imgbcont
 mydorpie.com##.rbancont
+mydramalist.com###mdl-game-widget
 mydramalist.com##.ad-removal-info
 mydramalist.com##.app-body > div:has(> div[class*="is-desktop-ads-"])
 mydramalist.com##.app-body > div[class]:has(> div[class] > .htlad-header_top)
@@ -14664,6 +14667,7 @@ mydramalist.com##.is-mrtmt2522.mrtmf2522
 mydramalist.com##.is-zmqft2522.zmqff2522
 mydramalist.com##.spnsr-top
 mydramalist.com##.vip-info
+mydramalist.com##.xrqz_right_2652
 mydramalist.com##[style="min-height: 600px;"]
 mydramalist.com##div[class*="is-desktop-ads-"]
 mydramalist.com##div[class^="htlad-film_box_"]
