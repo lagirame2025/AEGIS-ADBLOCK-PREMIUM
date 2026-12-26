@@ -10415,6 +10415,7 @@ cyberdaily.au,investordaily.com.au##.b-topLeaderboard
 cyberfortsoftware.com##.ads-overlay-player
 cyberfortsoftware.com##.ads-video-iklan
 cyberfortsoftware.com##.code-block:has( > .banner-row)
+cyberinsider.com##.mai-notice
 cybernews.com##.ad-campaign__aside
 cybernews.com##.bitdefender-campaign
 cybernews.com##.partner-content-block
@@ -11821,6 +11822,7 @@ futbin.com##.fb-ad-placement
 futbol24.com##.adv2
 futbol24.com##.rek
 futurecurrencyforecast.com##.cwc-tor-widget
+futurism.com##.mgid-container
 fux.com,pornerbros.com,porntube.com,tubedupe.com##.sponsored
 fxempire.com###header-ads-block
 fxempire.com##.dKBfBG
