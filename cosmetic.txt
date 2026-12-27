@@ -15514,6 +15514,9 @@ pewarta.co.id###top_ad_content
 pewarta.co.id##.billboard_ads1
 pewarta.co.id##.billboard_pushdown
 pewarta.co.id##.dynamic_ads
+pewpewtactical.com##.armanet-ad-unit
+pewpewtactical.com##.midpost-ad__1
+pewpewtactical.com##.midpost-ad__2
 pexels.com##.inline-ads
 pexels.com##[class*="GridLayout_item"]:has(img[src*="media.istockphoto.com/"])
 pexels.com##[data-testid="cell"]:has(a[href*="/k/eyJ"])
