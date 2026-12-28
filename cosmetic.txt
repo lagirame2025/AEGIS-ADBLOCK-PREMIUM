@@ -8091,8 +8091,6 @@
 404media.co##.ad-fixed__wrapper
 404media.co##.post__content > p:has(a[href^="https://srv.buysellads.com/"])
 411mania.com##.banner-homebottom-all
-46.166.167.16,semprot.com,semprotku.com###semprotpokemon_3
-46.166.167.16,semprot.com,semprotku.com###semprotpokemon_4
 48hills.org##.hills-adlabel
 4chan.org##.danbo-slot
 4dayweek.io##.notadvert-tile-wrapper
@@ -8504,7 +8502,7 @@ animeindo.co,auronbottle.com,eka.web.id,kazefuri.web.id,mangashiro.net,nontonbio
 animeindo.id##.nyaa300
 animeindo.id##.nyaa728
 animeindo.video##.in_up_ad-area
-animekhor.org,animexin.top###overplay
+animekhor.org,animexin.top,minioppai.org###overplay
 animekompi.sbs###teaser3[style="width: 100%;text-align: center;display: scroll;position:fixed;bottom: 0;margin: 0 auto;z-index: 103; "]
 animekompi.sbs##img[alt="bengkulutoto" i]
 animekompi.web.id##.cads
@@ -8615,6 +8613,7 @@ archaeologymag.com###tnp-leads-topbar
 archdaily.com##.js-publift
 architecturesideas.com##.linkpub_right_img
 archpaper.com##.an-ads
+areakomik.com###exoSlideDownOverlay
 areakomik.com##.komik-card.native-ad-slot
 areakomik.com##.lin-ad-img
 areakomik.com##.lin-header-ad-container
@@ -8691,8 +8690,8 @@ asiaone.com##.ao-article-video-wrapper
 asiaone.com##.dfp-tag-wrapper
 asiasizzle.com##div.popup-banner-content
 asiasizzle.com##div.popup-banner-grid
+asiasizzle.com,csnbiru.blog,flickerlust.com,indoxxihot.com,markasfilmhot.com###popup-banner-overlay
 asiasizzle.com,csnbiru.blog,flickerlust.com,indoxxihot.com,markasfilmhot.com##.ad-banner
-asiasizzle.com,flickerlust.com,indoxxihot.com,markasfilmhot.com###popup-banner-overlay
 asiaxbit.com,celebritymovieblog.com,interracial-girls.com###custom_html-2
 ask.com##.PartialKelkooResults
 askai.glarity.app##aside[aria-label="Advertisement"]
@@ -8967,8 +8966,6 @@ beautyjournal.id##.r-1ut4w64.r-14lw9ot.css-175oi2r
 beautynesia.id##.box-ads--container
 beautynesia.id,cnnindonesia.com,detik.com,disway.id,haibunda.com##.ads-slot
 becekku.club##img[src*="blogger.googleusercontent.com"][src$=".gif"]
-becekku.club,bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-header
-becekku.club,bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-header-mobile
 beckershospitalreview.com##.moduletable > .becker_doubleclick
 becleverwithyourcash.com##.in-post-ad-wrapper
 becleverwithyourcash.com##.sidebar-ad-section
@@ -9138,7 +9135,6 @@ bing.com##div[class="ins_exp vsp"]
 bing.com##li[data-idx]:has(#mm-ebad)
 binnews.com,iheart.com,jessekellyshow.com,steveharveyfm.com##.component-pushdown
 binnews.com,iheart.com,jessekellyshow.com,steveharveyfm.com##.component-recommendation
-bintangmawar.net###bmpop_adpB
 bintv.net##.pinned-ad
 bioinformant.com##[href="https://regenevive.com/bioinformant/%20"]
 bioinformant.com,geeksforgeeks.org,theretirementmanifesto.com###text-15
@@ -9308,12 +9304,9 @@ boingboing.net##.boing-amp-triple13-amp-1
 boingboing.net##.boing-homepage-after-first-article-in-list
 boingboing.net##.boing-leaderboard-below-menu
 boingboing.net##.boing-primis-video-in-article-content
+bokep.pemersatu.top##.pcs-ai-companion
 bokep.pemersatu.top,pemersatufun.com,pemersatufun.site##.age-gate
-bokepbox.club,pukihot.surf##a[target*="blank"]:has(img)
-bokepinaja.com,klikbokep.com##.happy-footer-mobile
-bokepinaja.com,klikbokep.com,lendirmania.com,video.pejuanglendir.site##.happy-under-player
-bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-sidebar
-bokepinaja.com,klikbokep.com,video.pejuanglendir.site##.happy-under-player-mobile
+bokepbox.club##a[target*="blank"]:has(img)
 bokepinaja.com,newbokepapp.site##.simple-banner
 bola.com,bola.net,dream.co.id,fimela.com,kapanlagi.com,liputan6.com,merdeka.com###in-image-ads
 bola.net,dream.co.id##.dfp-bframe-cont
@@ -9387,6 +9380,8 @@ boots.com###criteoSpContainer
 boots.com##.oct-listers-hits__item:has(.oct-teaser__listerCriteoAds)
 bootyheroes.com##.cross-promo-bnr
 boredbro.com###AdBox728
+bosku21.online##[href^="https://100prog.com"]
+bosku21.online##img[alt^="iklan judi" i]
 bosku21.online,lendirmania.com,sangetods.net##.active.adde_modal-overlay
 bosku21.online,lendirmania.com,sangetods.net##.adde_modal_detector-show.adde_modal_detector
 bossip.com##.fsb-desktop
@@ -10764,8 +10759,8 @@ dicoall.com##.sidebarListMenu > button:has([class^="item_adsMark"])
 dicoall.com##[href^="/ads/"]
 dicrotin.fun##.bulletinwp-bulletin-item
 dicrotin.fun,lendirmania.com##.happy-section
-dicrotin.fun,lendirmania.com##.video-block-happy
 dicrotin.fun,lendirmania.com##.video-block-happy-absolute
+dicrotin.fun,lendirmania.com,v9.kampungbokep.site##.video-block-happy
 dict.cc###adrig
 dict.cc###recthome
 dict.cc###recthomebot
@@ -12959,7 +12954,6 @@ indiatoday.in##.shopping__widget
 indiatodaygaming.com##.ads__container_rhs
 indiatvnews.com###ds_default_anchor
 indiedb.com,moddb.com##.supporter
-indo18plus.com##.promo-videos
 indobokepin.com##iframe[src*="dooods.pro/ads_banner"]
 indogamers.com###IklanIDGS
 indogamers.com###bottombanner
@@ -13374,14 +13368,7 @@ junauza.com##.adv-hd
 junosearch.net##.product-connexity-slideshow
 junosearch.net##.shopping_pole-bing
 juragan-anime.net##.banner3
-juragan.film##.idmuvi-afterplayer
-juragan.film##.idmuvi-topplayer
 juragan.film##.pop-overlay
-jurnalfaktual.id##.ad-wrap
-jurnalfaktual.id##.elementor-widget-foxiz-ad-script
-jurnalfaktual.id##.f-slideup
-jurnalfaktual.id##.top-site-ad
-jurnalfaktual.id##.widget-ad-script
 jurnalisindonesia.id##.nkt__stick
 just-dice.com##.realcontent
 just-food.com,railway-technology.com,retail-insight-network.com,verdict.co.uk##.gdm-orange-banner
@@ -13556,7 +13543,6 @@ kiz10.com##.ads-medium
 kiz10.com##.box-topads-x2
 kiz10.com##.boxadsmedium
 klarna.com##a[href*="&clickarea=sponsored&"]
-klikbokep.com##.happy-footer
 klto9.com##[style^="width:336px"]
 klz9.com###aigirlfriendad
 klz9.com###list-imga center:has(> a[id^="adLink"])
@@ -13786,8 +13772,6 @@ lawcommentary.com##.placements-fade-in
 laweekly.com##.law_center_ad
 lawinsider.com##.section-inline-partner-ad
 layarwarna21.se###bannerplayer-wrap
-layarwarna21.se,tv.sobatkeren21.ink##.idmuvi-floatbanner
-layarwarna21.se,tv.sobatkeren21.ink##.idmuvi-topbanner-aftermenu
 lazada.co.id,lazada.co.th,lazada.com.my,lazada.com.ph,lazada.sg,lazada.vn##.pdp-block__product-ads
 lbcgroup.tv##.ScriptDiv
 lcpdfr.com###ipsLayout_mainArea > .uBlockBrokeOurSiteIpsAreaBackground
@@ -14373,7 +14357,6 @@ minecraftskins.com##.antiblock-wrapper
 minerstat.com##.sevioads
 minerstat.com##[style$="min-height:90px;display:flex;justify-content:center;"]
 minidl.org##[href^="https://uploadgig.com/premium/index/"]
-minioppai.org###overplay
 miniwebtool.com###contain300-1
 miniwebtool.com###contain300-2
 miniwebtool.com##.normalvideo
@@ -15037,7 +15020,6 @@ nodejs.libhunt.com##.saashub-ad
 nofilmschool.com##.horizontal_ad
 nofilmschool.com##[class^="rblad-nfs_content"]
 nogomania.com##div[data-ocm-ad]
-nokephub.com##a[href^="https://genec77.space/"]
 nomat.top,nomat.world##.popup.show
 nontonme.com##.bannermovie
 nontonme.com##.banners
@@ -16037,6 +16019,7 @@ publichealthpolicyjournal.com##.custom-slider
 publish0x.com##.d-md-none.text-center
 publishedreporter.com##.no-bg-box-model
 pubs.rsc.org###journal-info > .text--centered
+pukihot.surf##a[target*="blank"]:has(img)
 punchline-gloucester.com##.js-analytics-event-click
 punchline-gloucester.com##.slideshow
 punishworld.com##.alrt-ver2
@@ -16452,7 +16435,6 @@ samsclub.com##div[data-testid="search-video-in-grid"]
 san.com##.atf-top-banner
 sange.link##.Dvr-B
 sange.link##.DvrCn
-sangevip.com##.promo-banner
 sankakucomplex.com##.scad
 sankakucomplex.com##.side300xmlc
 sansabanews.com###leader
@@ -16619,6 +16601,8 @@ semprot.com##.jual_tetek
 semprot.com##.semprotnenenmontok_2
 semprot.com##img[data-ad]
 semprot.com##semprotnenenmontok_f
+semprot.com,semprotku.com###semprotpokemon_3
+semprot.com,semprotku.com###semprotpokemon_4
 semprot.com,semprotku.com##.f_floating_div_row.f_floating_div
 semprot.com,semprotku.com##a[href^="http://bit.ly/"]
 sentres.com##.oax_ad_leaderboard
@@ -16713,6 +16697,7 @@ shiftdelete.net##.sd-ad
 shipt.com##.searchPageStaticBanner:has([href*="/shop/featured-promotions"])
 shipt.com##[id^="cms-ad_banner"]
 shirodoujin.com##.shirotheme-ad-modal
+shirodoujin.com##.site-placement
 shitbrix.com,tattoofailure.com##a[href^="http://goo.gl/"]
 shobiddak.com###homeShobiddakAds
 shockwave.com##.ympb_target_banner
@@ -18145,7 +18130,6 @@ tutorialspoint.com###adp_top_ads
 tutorialspoint.com###pg_top_ads
 tutorviacomputer.com##.topMargin15
 tutsplus.com##.avert
-tv.sobatkeren21.ink##.idmuvi-banner-aftercontent
 tv14.lk21official.cc###hbanner
 tv55.juragan.film##.mfp-inline-holder.mfp-s-ready.mfp-container
 tv55.juragan.film##.mfp-ready.mfp-with-zoom.mfp-no-margins.mfp-img-mobile
