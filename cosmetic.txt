@@ -11360,18 +11360,24 @@ fapfolder.club##.global-promo-banner
 fapfolder.club##a[href^="https://adsbrothermonnk"]
 fapfolder.club##a[href^="https://undress.cc/"]
 fapfolder.club##a[href^="https://www.kc4xmp9o.com/"]
+fapnado.com##.col:has(> .thumb > [target="_blank"][rel])
 fapnado.com##[class^="xpot"]
+fapnado.com,fapnado.xxx##.nav-cams
+fapnado.com,fapnado.xxx##.nav-play-sex-games
 fapnado.com,fapnado.xxx##.zpot-horizontal
 fapnado.com,fapnado.xxx##.zpot-vertical
+fapnado.com,fapnado.xxx##[style="height: 400px; width: 1240px; margin: 0 auto; text-align: center;"]
+fapnado.com,fapnado.xxx,some.porn,xcafe.com##.fluid_html_on_pause_container
+fapnado.com,fapnado.xxx,trashreality.com##.hqb-topbar
+fapnado.com,fapnado.xxx,trashreality.com##[class="item"]:has(> [target="_blank"][rel])
 fapnado.com,young-sexy.com##.popup
-fapnado.xxx##.fluid_start_container
-fapnado.xxx##.hqb-topbar
+fapnado.xxx##.asgivb-layer
 fapnado.xxx##.pause-ad-pullup
-fapnado.xxx##.text_link_holder
-fapnado.xxx,some.porn,xcafe.com##.fluid_html_on_pause_container
+fapnado.xxx,trashreality.com##.fluid_start_container
+fapnado.xxx,trashreality.com##.text_link_holder
 faponic.com##.zkido_div
-faptor.com##.dblock
 faptor.com##.zpot-horizontal-img
+faptor.com,trashreality.com##.dblock
 farfetch.com##[data-testid="featured"]:has([data-ffref*="sponsoredBy"])
 fark.com###sellwyld
 fark.com##.top_right_container
@@ -18045,6 +18051,7 @@ transfermarkt.com###zLHXgnIj
 transfermarkt.com##[src*="https://www.transfermarkt.com/image/"]
 transportandenergy.com##.elementor-element-16336d8
 transportandenergy.com##.elementor-popup-modal
+trashreality.com##.zblurb > .table
 travelm.de###ad__banner
 travelm.de##.ad__row
 travelm.de##.header__banner
@@ -18970,6 +18977,8 @@ xdaforums.com###xdaforums_right_2
 xerotica.com##.ofx-ads-slot
 xerotica.com##.pv-shelf
 xfantazy.com##.partwidg1
+xgroovy.com###headMA
+xgroovy.com###headMB
 xgroovy.com##.fluid-b
 xgroovy.com##.fluid_next_video_left
 xgroovy.com##.fluid_next_video_right
