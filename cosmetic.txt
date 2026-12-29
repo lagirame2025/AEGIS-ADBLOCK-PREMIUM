@@ -19276,9 +19276,12 @@ zeenews.india.com##.ads-placeholder-internal
 zeenews.india.com##[class^="ads-box"]
 zerochan.net##[style$="min-height: 300px !important; "]
 zerohedge.com###in-content-video
+zerohedge.com###store-promo
 zerohedge.com##.left-rail
 zerohedge.com##.native
 zerohedge.com##.rectangle-large
+zerohedge.com##.zh-sticky-leaderboard-bar
+zerohedge.com##.zh-sticky-top-spacer
 zerohedge.com##[class^="PromoButton"]
 zerohedge.com##a[class^="endorsement"]
 zerolives.com##.munder-fn5udnsn
