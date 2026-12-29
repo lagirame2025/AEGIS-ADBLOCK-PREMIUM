@@ -4305,6 +4305,7 @@
 #upper_advertising
 #upper_small_ad
 #upperad
+#vastnode
 #velsof_wheel_container
 #vert-ads
 #vertAd2
@@ -7997,7 +7998,6 @@
 .adslot-banner
 .adslot-billboard
 .adslot-feature
-.adslot-inline-wide
 01nonton.com,indomv.net,nekopoi.care,nonton789.com,zonabola.id##a[href^="http://bit.ly/"]
 01ntn.top###banlogo
 01ntn.top###topban
@@ -18192,6 +18192,7 @@ twitch.tv##button[aria-label="Learn more about this ad"]
 twitter.com,x.com##.promoted-account
 twitter.com,x.com##.stream-item-group-start[label="promoted"]
 twitter.com,x.com##.tweet:has(.promo)
+twitter.com,x.com##[data-href^="/search"][data-href*="src=promoted_trend_click"]
 twitter.com,x.com##a[href*="src=promoted_trend_click"]
 twitter.com,x.com##a[href*="src=promoted_trend_click"] + div
 twitter.com,x.com##div[data-testid="UserCell"]:has(path[d$="10H8.996V8h7v7z"])
