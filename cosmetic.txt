@@ -10180,6 +10180,7 @@ consumerreports.org##.monetate_selectorHTML_48e69fae
 contactform7.com##.cf7com-bsa-zone
 content.techgig.com##.first-arti-banner
 content.techgig.com##.top-banner-bx
+controllerstech.com##.code-block:has(> [id^="rotator"])
 controllerstech.com,simpleflying.com##a[rel*="sponsored"]
 convars.com##.da14
 conversanttraveller.com###text-39
