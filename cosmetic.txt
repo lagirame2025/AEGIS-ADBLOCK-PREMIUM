@@ -13002,6 +13002,7 @@ indy100.com###content_7
 indy100.com###thirdparty01
 indy100.com##.ad_300x250
 indy100.com##.addressed_cls
+indy100.com##[data-exs-config]
 indy100.com,tarladalal.com###top_banner
 indysmix.com,wzpl.com##.block-content > a[href^="https://sweetjack.com/local"]
 inews.co.uk##.inews__advert
