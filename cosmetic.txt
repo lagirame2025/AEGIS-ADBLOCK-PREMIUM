@@ -9104,7 +9104,9 @@ binaries4all.com###payserver
 bincodes.com##.transferwise
 bing.com###b_wt_adepd
 bing.com###bepfo.popup[style^="visibility: visible"]
+bing.com##.ad_cvr
 bing.com##.ad_sc
+bing.com##.ad_scpa
 bing.com##.adsMvCarousel
 bing.com##.b_ad
 bing.com##.b_adBottom
@@ -15447,7 +15449,7 @@ pedulirakyat.co.id,tangerangnews.co.id,tribunrakyat.com##.parallax.billboard
 peekvids.com###mediaPlayerBanner
 peekvids.com##.card-deck-promotion
 peekvids.com##.mediaPlayerSponsored
-peekvids.com,playvids.com,pornflip.com##.invideoBlock
+peekvids.com,playvids.com,pornflip.com,pornoeggs.com##.invideoBlock
 pemersatu.top##.ad
 pemersatu.top,pemersatudotfun.com###myDiv
 pemersatufun.com###advertisement
@@ -18204,6 +18206,7 @@ twitter.com,x.com##div[data-testid="eventHero"]:has(path[d$="10H8.996V8h7v7z"])
 twitter.com,x.com##div[data-testid="placementTracking"]:has(div[data-testid$="-impression-pixel"])
 twitter.com,x.com##div[data-testid="trend"]:has(path[d$="10H8.996V8h7v7z"])
 twitter.com,x.com##div[role="article"]:has([id$="-promoted"])
+twitter.com,x.com##li[data-index]:has(a[target="_blank"][rel][href*="twclid="])
 twstalker.com##div[style^="max-width: 728px; width: 100%;"]
 txxx.com##._ccw-wrapper
 txxx.com##.herrmhlmolu
