@@ -11658,6 +11658,7 @@ forkast.news##.fk-cta
 forkast.news##a[href^="https://h5.whalefin.com/landing2/"]
 formula1.com##.f1-dfp-banner-wrapper
 formula1.com##.js-promo-item
+forth.news##.adInFeed
 fortnitetracker.com##.love-container__content
 fortune.com###Leaderboard0
 fortune.com###outbrain-container
