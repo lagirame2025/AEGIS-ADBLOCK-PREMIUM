@@ -8807,6 +8807,7 @@ autonocion.com##.od-sticky-wrap
 autoplius.lt###banner_right
 autoplius.lt##.headtop
 autoplius.lt##.leader-board-wrapper
+autos.yahoo.com##[data-pw="top-center-ad"]
 autosport.com##.ms-apb
 autosport.com##.ms-side-items--with-banner
 autosport.com,motorsport.com##.ms-hapb
@@ -16986,6 +16987,7 @@ sports.yahoo.com###mrt-node-Lead-7-Ad
 sports.yahoo.com###mrt-node-Secondary-0-Ad
 sports.yahoo.com###mrt-node-SecondaryRight-1-Ad
 sports.yahoo.com###mrt-node-SecondaryRight-3-Ad
+sports.yahoo.com###top_center-sports_970-container
 sports.yahoo.com##.btm-sda
 sports.yahoo.com##.sda-ins
 sportscardforum.com###wgo_affiliates
@@ -17289,6 +17291,8 @@ tech.hindustantimes.com##.m-to-add
 tech.hindustantimes.com##.primeDay
 tech.hindustantimes.com##.sponsoredBox
 tech.hindustantimes.com##.topGadgetsAppend
+tech.yahoo.com##[aria-label="Top Center Ad"]
+tech.yahoo.com##[id*="mid-center-ad-"]
 techbarrista.com###block-12
 techbarrista.com###block-13
 techbarrista.com###block-14
