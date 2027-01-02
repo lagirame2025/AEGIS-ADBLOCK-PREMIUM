@@ -10615,6 +10615,7 @@ dbltap.com##.style_7z5va1-o_O-style_48hmcm-o_O-style_1ts1q2h
 dcnewsnow.com,ktla.com###bestreviews-widget
 dcrainmaker.com,fijisun.com.fj##.widget-1
 dead-frog.com###site_top
+deadline.com##[data-pmc-adm-ad-id]
 debenhams.com##div[data-test-id^="sponsored-product-card"]
 debka.com##.top-full-width-sidebar
 deccanchronicle.com##.to-be-async-loaded-ad:has(> [style*="center"])
